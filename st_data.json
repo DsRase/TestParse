@@ -1,0 +1,3509 @@
+[
+    {
+        "id": 743292,
+        "name": "Блендер погружной WELGOT 220–240В, 50–60Гц, Арт. HB6095A-GS",
+        "priceRegular": 459899,
+        "price": 264399,
+        "brand": "WELGOT"
+    },
+    {
+        "id": 743293,
+        "name": "Тостер WELGOT 220–240В, 50–60Гц, 800Вт, Арт. TA1760-GS",
+        "priceRegular": 398899,
+        "price": 398899,
+        "brand": "WELGOT"
+    },
+    {
+        "id": 739562,
+        "name": "Тостер WELGOT Retro, металл, 850Вт, Арт. BT-03",
+        "priceRegular": 399900,
+        "price": 269900,
+        "brand": "WELGOT"
+    },
+    {
+        "id": 739506,
+        "name": "Блендер погружной WELGOT Retro, 4в1, 1200Вт, Арт. BT-HB01",
+        "priceRegular": 399900,
+        "price": 199900,
+        "brand": "WELGOT"
+    },
+    {
+        "id": 743360,
+        "name": "Блендер погружной WELGOT 220–240В, 50–60Гц, 1500Вт, Арт. HE-2071BH",
+        "priceRegular": 389900,
+        "price": 249900,
+        "brand": "WELGOT"
+    },
+    {
+        "id": 743295,
+        "name": "Лампа настольная HOMECLUB D/E 100–240В, 50–60Гц, Арт. YRL-TL01",
+        "priceRegular": 199900,
+        "price": 119900,
+        "brand": "HOMECLUB"
+    },
+    {
+        "id": 743296,
+        "name": "Лампа настольная HOMECLUB D/E 100–240В, 50–60Гц, Арт. YRL-TL02",
+        "priceRegular": 169900,
+        "price": 79900,
+        "brand": "HOMECLUB"
+    },
+    {
+        "id": 743297,
+        "name": "Светильник HOMECLUB перезаряжаемая литиевая батарея, Арт. YRL-TL04",
+        "priceRegular": 179900,
+        "price": 99900,
+        "brand": "HOMECLUB"
+    },
+    {
+        "id": 743336,
+        "name": "Светильник HOMECLUB 3в1, аккумуляторный, сенсорное управление, Арт. C-LEC015",
+        "priceRegular": 219900,
+        "price": 149900,
+        "brand": "HOMECLUB"
+    },
+    {
+        "id": 743358,
+        "name": "Лампа настольная HOMECLUB 100–240В, 50–60Гц, Арт. YRL-TL05",
+        "priceRegular": 149900,
+        "price": 99900,
+        "brand": "HOMECLUB"
+    },
+    {
+        "id": 743418,
+        "name": "Чайник HOMECLUB вращение на 360 градусов, 2200Вт, пластик, Strix, Арт. K519NN",
+        "priceRegular": 219900,
+        "price": 129900,
+        "brand": "HOMECLUB"
+    },
+    {
+        "id": 743419,
+        "name": "Тостер HOMECLUB 930Вт, пластик, 7 уровней, Арт. ST-896B",
+        "priceRegular": 279900,
+        "price": 149900,
+        "brand": "HOMECLUB"
+    },
+    {
+        "id": 743317,
+        "name": "Фен HOMECLUB 1800Вт, складной, 2 скорости, Арт. A9043",
+        "priceRegular": 279900,
+        "price": 169900,
+        "brand": "HOMECLUB"
+    },
+    {
+        "id": 743420,
+        "name": "Отпариватель ручной HOMECLUB 1200Вт, складной, Арт. T21AE",
+        "priceRegular": 279900,
+        "price": 149900,
+        "brand": "HOMECLUB"
+    },
+    {
+        "id": 739369,
+        "name": "Массажер для ног WELGOT тканевый, 3 режима, пульт управления, подогрев, автоотключение, Арт. MU3200A",
+        "priceRegular": 927899,
+        "price": 579899,
+        "brand": "WELGOT"
+    },
+    {
+        "id": 738691,
+        "name": "Печь HOMECLUB 30л, Арт. MU2203",
+        "priceRegular": 637899,
+        "price": 463899,
+        "brand": "HOMECLUB"
+    },
+    {
+        "id": 738693,
+        "name": "Чайник HOMECLUB Strix, 2200Вт, Арт. KEP0302-GS",
+        "priceRegular": 149900,
+        "price": 99900,
+        "brand": "HOMECLUB"
+    },
+    {
+        "id": 438004,
+        "name": "Элементы питания ЛЕНТА АА алкалиновый Арт. ALR604, 4шт",
+        "priceRegular": 16999,
+        "price": 9999,
+        "brand": "ЛЕНТА"
+    },
+    {
+        "id": 438003,
+        "name": "Элементы питания ЛЕНТА ААА алкалиновая Арт. ALR0304, 4шт",
+        "priceRegular": 16999,
+        "price": 9999,
+        "brand": "ЛЕНТА"
+    },
+    {
+        "id": 476650,
+        "name": "Батарейки алкалиновые GP Super Alkaline АA, 10+2шт бесплатно",
+        "priceRegular": 80999,
+        "price": 44599,
+        "brand": "GP"
+    },
+    {
+        "id": 484825,
+        "name": "Элемент питания ЛЕНТА CR2032, 2шт",
+        "priceRegular": 11499,
+        "price": 9199,
+        "brand": "ЛЕНТА"
+    },
+    {
+        "id": 662990,
+        "name": "Элемент питания ЛЕНТА АА, LR6, 1,5В, алкалиновый Арт. ALR608, 8шт",
+        "priceRegular": 20999,
+        "price": 15999,
+        "brand": "ЛЕНТА"
+    },
+    {
+        "id": 476546,
+        "name": "Батарейки алкалиновые GP Super Alkaline АAA, 10+2шт бесплатно",
+        "priceRegular": 66499,
+        "price": 44599,
+        "brand": "GP"
+    },
+    {
+        "id": 30873,
+        "name": "Батарейки алкалиновые GP Super Alkaline АА, 4шт",
+        "priceRegular": 31499,
+        "price": 26999,
+        "brand": "GP"
+    },
+    {
+        "id": 438005,
+        "name": "Элементы питания ЛЕНТА ААА алкалиновая Арт. ALR0312, 12шт",
+        "priceRegular": 29999,
+        "price": 23999,
+        "brand": "ЛЕНТА"
+    },
+    {
+        "id": 438006,
+        "name": "Элементы питания ЛЕНТА АА алкалиновый Арт. ALR612, 12шт",
+        "priceRegular": 29999,
+        "price": 23999,
+        "brand": "ЛЕНТА"
+    },
+    {
+        "id": 97936,
+        "name": "Батарейки алкалиновые GP Super Alkaline АAА, 4шт",
+        "priceRegular": 48999,
+        "price": 29999,
+        "brand": "GP"
+    },
+    {
+        "id": 662980,
+        "name": "Элемент питания ЛЕНТА ААА, LR03, 1,5В, алкалиновый Арт. ALR308, 8шт",
+        "priceRegular": 20999,
+        "price": 15999,
+        "brand": "ЛЕНТА"
+    },
+    {
+        "id": 546915,
+        "name": "Чайник 365 ДНЕЙ металлический, Арт. S420",
+        "priceRegular": 92699,
+        "price": 67799,
+        "brand": "365 ДНЕЙ"
+    },
+    {
+        "id": 370571,
+        "name": "Разветвитель СТАРТ электрический 3 розетки без заземления",
+        "priceRegular": 11399,
+        "price": 11399,
+        "brand": "СТАРТ"
+    },
+    {
+        "id": 183621,
+        "name": "Машинка для удаления катышков ENERGY GE-706/826 Арт. 159907/159921",
+        "priceRegular": 26399,
+        "price": 23499,
+        "brand": "ENERGY"
+    },
+    {
+        "id": 543540,
+        "name": "Блендер HOMECLUB JK1195",
+        "priceRegular": 235099,
+        "price": 145499,
+        "brand": "HOMECLUB"
+    },
+    {
+        "id": 695996,
+        "name": "Блендер WELGOT 3в1, Арт. JK1232",
+        "priceRegular": 399900,
+        "price": 169900,
+        "brand": "WELGOT"
+    },
+    {
+        "id": 700641,
+        "name": "Батарейка OPTICELL Specialty 2032, Арт. 5060002, 2шт",
+        "priceRegular": 38900,
+        "price": 24999,
+        "brand": "OPTICELL"
+    },
+    {
+        "id": 751768,
+        "name": "Блендер RED SOLUTION Fusion, 220–240В, мощность 600–900Вт, Арт. HB2911",
+        "priceRegular": 436050,
+        "price": 199900,
+        "brand": "RED SOLUTION"
+    },
+    {
+        "id": 516573,
+        "name": "Удлинитель сетевой HOME CLUB S 3x1-Z -20 с заземлением, без выключателя 10A",
+        "priceRegular": 44999,
+        "price": 29999,
+        "brand": null
+    },
+    {
+        "id": 430601,
+        "name": "Сетевой фильтр ЭРА 5 розеток с заземлением с выключателем, 5м",
+        "priceRegular": 99999,
+        "price": 71999,
+        "brand": "ЭРА"
+    },
+    {
+        "id": 751771,
+        "name": "Блендер RED SOLUTION Fusion, 220–240В, мощность 800–1200Вт, Арт. HB2921KM",
+        "priceRegular": 949905,
+        "price": 399900,
+        "brand": "RED SOLUTION"
+    },
+    {
+        "id": 710178,
+        "name": "Элемент питания ЛЕНТА/ENERGY LR44, 10шт",
+        "priceRegular": 22799,
+        "price": 11399,
+        "brand": "ENERGY"
+    },
+    {
+        "id": 662989,
+        "name": "Элемент питания ЛЕНТА АА, LR6, 1,5В, алкалиновый Арт. ALR606, 6шт",
+        "priceRegular": 20599,
+        "price": 15999,
+        "brand": "ЛЕНТА"
+    },
+    {
+        "id": 709943,
+        "name": "Элемент питания ENERGY BY LENTEL CR2032-2B, 2шт",
+        "priceRegular": 22999,
+        "price": 11499,
+        "brand": "LENTEL"
+    },
+    {
+        "id": 696176,
+        "name": "Элемент питания OPTICELL Basic AAA, Арт. 5051002, 4шт",
+        "priceRegular": 38999,
+        "price": 23999,
+        "brand": "OPTICELL"
+    },
+    {
+        "id": 516593,
+        "name": "Удлинитель сетевой HOME CLUB S 3x3-Z -20 с заземлением без выключателя 10A",
+        "priceRegular": 54999,
+        "price": 32999,
+        "brand": null
+    },
+    {
+        "id": 543610,
+        "name": "Чайник 365 ДНЕЙ стеклянный, синяя светодиодная подсветка, евровилка,  шнур 0,7м, Арт. S421",
+        "priceRegular": 146799,
+        "price": 90299,
+        "brand": "365 ДНЕЙ"
+    },
+    {
+        "id": 716356,
+        "name": "Лампа накаливания HOMECLUB Шар 60Вт, Е27, теплый свет, Арт. ДШ230-60-1",
+        "priceRegular": 5899,
+        "price": 3599,
+        "brand": "HOMECLUB"
+    },
+    {
+        "id": 176149,
+        "name": "Батарейки алкалиновые GP Ultra Alkaline AА, 8шт",
+        "priceRegular": 87099,
+        "price": 44099,
+        "brand": "GP"
+    },
+    {
+        "id": 596115,
+        "name": "Тостер HOMECLUB TA01116-GS",
+        "priceRegular": 181499,
+        "price": 100799,
+        "brand": "HOMECLUB"
+    },
+    {
+        "id": 751790,
+        "name": "Фен RED SOLUTION Fusion, мощность 2000Вт, напряжение 220-240В, Арт. F505",
+        "priceRegular": 284050,
+        "price": 159900,
+        "brand": "RED SOLUTION"
+    },
+    {
+        "id": 662988,
+        "name": "Элемент питания ЛЕНТА АА, LR6, 1,5В, алкалиновый Арт. ALR602, 2шт",
+        "priceRegular": 6999,
+        "price": 4999,
+        "brand": "ЛЕНТА"
+    },
+    {
+        "id": 480958,
+        "name": "Элемент питания ЛЕНТА 6LR61 крона алкалиновый Арт. AL6LR611, 1шт",
+        "priceRegular": 14899,
+        "price": 12599,
+        "brand": "ЛЕНТА"
+    },
+    {
+        "id": 661883,
+        "name": "Кабель для зарядки LENTEL 3в1 Арт. AL-2",
+        "priceRegular": 45999,
+        "price": 17299,
+        "brand": "LENTEL"
+    },
+    {
+        "id": 689180,
+        "name": "Элемент питания ENERGY BY LENTEL Alkaline battery, Арт. AAA LR03-4B",
+        "priceRegular": 22999,
+        "price": 19599,
+        "brand": "LENTEL"
+    },
+    {
+        "id": 751766,
+        "name": "Пылесос вертикальный RED SOLUTION мощность 160Вт, Арт. V375",
+        "priceRegular": 1329050,
+        "price": 599900,
+        "brand": "RED SOLUTION"
+    },
+    {
+        "id": 696177,
+        "name": "Элемент питания OPTICELL Basic AA, Арт. 5051001, 4шт",
+        "priceRegular": 38999,
+        "price": 23999,
+        "brand": "OPTICELL"
+    },
+    {
+        "id": 689077,
+        "name": "Элемент питания ENERGY BY LENTEL Alkaline battery, Арт. AA LR6-4B",
+        "priceRegular": 22799,
+        "price": 19399,
+        "brand": "LENTEL"
+    },
+    {
+        "id": 750368,
+        "name": "Мультимедийная станция HOMECLUB 7в1 Oriental, колонка 10Вт, зарядка 15Вт, Арт. OS-1987B",
+        "priceRegular": 359599,
+        "price": 359599,
+        "brand": "HOMECLUB"
+    },
+    {
+        "id": 751789,
+        "name": "Утюг RED SOLUTION напряжение 220-240В, мощность 2500Вт, Арт. C303",
+        "priceRegular": 379050,
+        "price": 179900,
+        "brand": "RED SOLUTION"
+    },
+    {
+        "id": 201561,
+        "name": "Батарейки алкалиновые GP Ultra Alkaline AАA, 8шт",
+        "priceRegular": 87799,
+        "price": 44499,
+        "brand": "GP"
+    },
+    {
+        "id": 712245,
+        "name": "Лампа ОНЛАЙТ шарик 15Вт Е27 дневной свет, Арт. 90462",
+        "priceRegular": 21899,
+        "price": 12699,
+        "brand": "ОНЛАЙТ"
+    },
+    {
+        "id": 712243,
+        "name": "Лампа ОНЛАЙТ свеча 15Вт Е14 дневной свет, Арт. 90453",
+        "priceRegular": 21699,
+        "price": 12599,
+        "brand": "ОНЛАЙТ"
+    },
+    {
+        "id": 430423,
+        "name": "Удлинитель 365 ДНЕЙ 3 розетки без заземления, 1,5м",
+        "priceRegular": 21699,
+        "price": 21699,
+        "brand": "365 ДНЕЙ"
+    },
+    {
+        "id": 751750,
+        "name": "Аэрогриль RED SOLUTION Fusion, мощность 1350Вт, напряжение 220–240В, Арт. W266",
+        "priceRegular": 1329050,
+        "price": 499900,
+        "brand": "RED SOLUTION"
+    },
+    {
+        "id": 215894,
+        "name": "Фонарь компактный светодиодный LENTEL GL05, 9 светодиодов",
+        "priceRegular": 18299,
+        "price": 11399,
+        "brand": "LENTEL"
+    },
+    {
+        "id": 750349,
+        "name": "Аромадиффузер HOMECLUB Oriental, пульт управления, RGB-подсветка, 250мл, Арт. MU9192",
+        "priceRegular": 241899,
+        "price": 241899,
+        "brand": "HOMECLUB"
+    },
+    {
+        "id": 369638,
+        "name": "Весы кухонные ОТЛИЧНАЯ ЦЕНА/365 ДНЕЙ К71 электронные",
+        "priceRegular": 68899,
+        "price": 57399,
+        "brand": "365 ДНЕЙ"
+    },
+    {
+        "id": 751067,
+        "name": "Гриль-духовка RED SOLUTION Fusion, мощность 2150Вт, напряжение 220–240В, Арт. G831D",
+        "priceRegular": 1234050,
+        "price": 599900,
+        "brand": "RED SOLUTION"
+    },
+    {
+        "id": 480962,
+        "name": "Элемент питания ЛЕНТА LR20 алкалиновый Арт. ALLR202, 2шт",
+        "priceRegular": 34499,
+        "price": 24199,
+        "brand": "ЛЕНТА"
+    },
+    {
+        "id": 447130,
+        "name": "Мясорубка REDMOND RMG-1223-6, черная",
+        "priceRegular": 749900,
+        "price": 479900,
+        "brand": "RED"
+    },
+    {
+        "id": 744862,
+        "name": "Батарейки OPTICELL Simply AA, Арт. 5051012, 4шт",
+        "priceRegular": 39999,
+        "price": 24999,
+        "brand": "OPTICELL"
+    },
+    {
+        "id": 735432,
+        "name": "Весы кухонные PLATINUM CHOICE нержавеющая сталь, Арт. T21",
+        "priceRegular": 225899,
+        "price": 67799,
+        "brand": "PLATINUM CHOICE"
+    },
+    {
+        "id": 751066,
+        "name": "Отпариватель ручной RED SOLUTION мощность 1600Вт, напряжение 220–240В, Арт. HS702",
+        "priceRegular": 331550,
+        "price": 149900,
+        "brand": "RED SOLUTION"
+    },
+    {
+        "id": 647060,
+        "name": "Вспениватель молока HOMECLUB Арт. KJBQ-5",
+        "priceRegular": 45499,
+        "price": 34099,
+        "brand": "HOMECLUB"
+    },
+    {
+        "id": 751765,
+        "name": "Весы напольные RED SOLUTION батарейки ААА – 3шт, напряжение 4,5В, Арт. BS760",
+        "priceRegular": 227050,
+        "price": 99999,
+        "brand": "RED SOLUTION"
+    },
+    {
+        "id": 746749,
+        "name": "Чайник РЕДМОНД черный, нержавеющая сталь/термостойкое стекло/пластик, Арт. KG229",
+        "priceRegular": 249900,
+        "price": 149900,
+        "brand": "РЕДМОНД"
+    },
+    {
+        "id": 712314,
+        "name": "Лампа ОНЛАЙТ шарик 15Вт Е27 теплый свет, Арт. 90461",
+        "priceRegular": 21899,
+        "price": 12699,
+        "brand": "ОНЛАЙТ"
+    },
+    {
+        "id": 669727,
+        "name": "Лампа светодиодная ЭРА RED LINE LED A65-25W-840-E27 R Е27/E27 25Вт, груша, нейтральный белый свет Арт. Б0048010",
+        "priceRegular": 25299,
+        "price": 18399,
+        "brand": "ЭРА"
+    },
+    {
+        "id": 734961,
+        "name": "Миксер ручной HOMECLUB, Арт. MUHD11",
+        "priceRegular": 99900,
+        "price": 59999,
+        "brand": "HOMECLUB"
+    },
+    {
+        "id": 722840,
+        "name": "Батарейки OPTICELL Basic AAA, Арт. 5051011, 12шт",
+        "priceRegular": 109900,
+        "price": 59999,
+        "brand": "OPTICELL"
+    },
+    {
+        "id": 516575,
+        "name": "Удлинитель сетевой HOME CLUB S 5x3-ZV -20 с заземлением выключатель 10A",
+        "priceRegular": 59999,
+        "price": 49999,
+        "brand": null
+    },
+    {
+        "id": 662978,
+        "name": "Элемент питания ЛЕНТА ААА, LR03, 1,5В, алкалиновый Арт. ALR0302, 2шт",
+        "priceRegular": 6999,
+        "price": 4999,
+        "brand": "ЛЕНТА"
+    },
+    {
+        "id": 516557,
+        "name": "Удлинитель сетевой HOME CLUB S 3x3 -20 без заземления без выключателя 10A",
+        "priceRegular": 39999,
+        "price": 29999,
+        "brand": null
+    },
+    {
+        "id": 718027,
+        "name": "Лампа накаливания HOMECLUB свеча 60Вт, Е14, теплый свет",
+        "priceRegular": 6399,
+        "price": 3499,
+        "brand": "HOMECLUB"
+    },
+    {
+        "id": 708179,
+        "name": "Лампа светодиодная ОНЛАЙТ Груша 7Вт E27 холодный свет, Арт. 61139",
+        "priceRegular": 8900,
+        "price": 5999,
+        "brand": "ОНЛАЙТ"
+    },
+    {
+        "id": 58204,
+        "name": "Сушилка для обуви ТИМСОН 2416 противогрибковая",
+        "priceRegular": 206899,
+        "price": 149900,
+        "brand": "ТИМСОН"
+    },
+    {
+        "id": 722733,
+        "name": "Батарейки OPTICELL Basic AA, Арт. 5051010, 12шт",
+        "priceRegular": 109900,
+        "price": 65999,
+        "brand": "OPTICELL"
+    },
+    {
+        "id": 712277,
+        "name": "Лампа ОНЛАЙТ шарик 15Вт Е14 дневной свет, Арт. 90459",
+        "priceRegular": 21899,
+        "price": 12699,
+        "brand": "ОНЛАЙТ"
+    },
+    {
+        "id": 751770,
+        "name": "Мультиварка RED SOLUTION Fusion, сенсорная, мощность 860Вт, Арт. M4310",
+        "priceRegular": 1139050,
+        "price": 499900,
+        "brand": "RED SOLUTION"
+    },
+    {
+        "id": 647088,
+        "name": "Мельница для специй HOMECLUB электрическая Арт. KDL-511",
+        "priceRegular": 69900,
+        "price": 64900,
+        "brand": "HOMECLUB"
+    },
+    {
+        "id": 30881,
+        "name": "Батарейка алкалиновая GP 23A MN21 12V",
+        "priceRegular": 17299,
+        "price": 13799,
+        "brand": "GP"
+    },
+    {
+        "id": 718178,
+        "name": "Набор пакетов для вакуумной упаковки HOMECLUB, Арт. MU1904AS",
+        "priceRegular": 18999,
+        "price": 13999,
+        "brand": "HOMECLUB"
+    },
+    {
+        "id": 367187,
+        "name": "Фен HOMECLUB 2200Вт, серый",
+        "priceRegular": 179099,
+        "price": 111899,
+        "brand": "HOMECLUB"
+    },
+    {
+        "id": 736237,
+        "name": "Мультиварка HOMECLUB, Арт. MC-12",
+        "priceRegular": 399900,
+        "price": 249900,
+        "brand": "HOMECLUB"
+    },
+    {
+        "id": 560840,
+        "name": "Кабель GAL 2648/2222/5422 USB – Type-C 2А, нейлоновый, 2м",
+        "priceRegular": 68999,
+        "price": 34499,
+        "brand": "GAL"
+    },
+    {
+        "id": 560816,
+        "name": "Кабель GAL 2647/2223/5421 USB – 8-pin 2А, нейлоновый, 2м",
+        "priceRegular": 49999,
+        "price": 25999,
+        "brand": "GAL"
+    },
+    {
+        "id": 516595,
+        "name": "Удлинитель сетевой HOME CLUB S 5x5-ZV -20 с заземлением выключатель 10A",
+        "priceRegular": 89999,
+        "price": 59900,
+        "brand": null
+    },
+    {
+        "id": 720922,
+        "name": "Блендер RED SOLUTION COLORSENSE 2906P, 800Вт–1200Вт",
+        "priceRegular": 554899,
+        "price": 313400,
+        "brand": "RED SOLUTION"
+    },
+    {
+        "id": 749514,
+        "name": "Ведро сенсорное для мусора HOMECLUB Oriental, аккумуляторное, LED-подсветка, 12л, Арт. YF-PP15L",
+        "priceRegular": 219899,
+        "price": 219899,
+        "brand": "HOMECLUB"
+    },
+    {
+        "id": 751773,
+        "name": "Расческа-выпрямитель RED SOLUTION мощность 65Вт, напряжение 220–240В, Арт. HB242",
+        "priceRegular": 379050,
+        "price": 199900,
+        "brand": "RED SOLUTION"
+    },
+    {
+        "id": 689239,
+        "name": "Элемент питания ENERGY BY LENTEL Alkaline battery, Арт. AA LR6-12B",
+        "priceRegular": 56999,
+        "price": 39899,
+        "brand": "LENTEL"
+    },
+    {
+        "id": 718042,
+        "name": "Упаковщик вакуумный HOMECLUB, Арт. MU1904",
+        "priceRegular": 189900,
+        "price": 129900,
+        "brand": "HOMECLUB"
+    },
+    {
+        "id": 738554,
+        "name": "Чайник RED SOLUTION мощность 1850–2200Вт, объем 1.8л, Арт. G121",
+        "priceRegular": 399900,
+        "price": 259900,
+        "brand": "RED SOLUTION"
+    },
+    {
+        "id": 373897,
+        "name": "Сетевой фильтр ЭРА 5розеток с заземлением выключателем Б0015214, 1,5м",
+        "priceRegular": 69999,
+        "price": 48999,
+        "brand": "ЭРА"
+    },
+    {
+        "id": 480960,
+        "name": "Элемент питания ЛЕНТА LR14 Арт. ALLR142, 2шт",
+        "priceRegular": 22999,
+        "price": 17299,
+        "brand": "ЛЕНТА"
+    },
+    {
+        "id": 662979,
+        "name": "Элемент питания ЛЕНТА ААА, LR03, 1,5В, алкалиновый Арт. ALR0306, 6шт",
+        "priceRegular": 20699,
+        "price": 16099,
+        "brand": "ЛЕНТА"
+    },
+    {
+        "id": 728827,
+        "name": "Насадка для электрической зубной щетки ORAL-B CrossAction EB50RX, 4шт",
+        "priceRegular": 216599,
+        "price": 148299,
+        "brand": "ORAL-B"
+    },
+    {
+        "id": 865986,
+        "name": "Миксер ручной TENDENZA 300Вт, 7 скоростей, 1500 об/мин, Арт. TZ-HM001",
+        "priceRegular": 113999,
+        "price": 68399,
+        "brand": "TENDENZA"
+    },
+    {
+        "id": 708004,
+        "name": "Лампа светодиодная ОНЛАЙТ Свеча 10Вт E14 нейтральный, Арт. 61963",
+        "priceRegular": 14099,
+        "price": 5899,
+        "brand": "ОНЛАЙТ"
+    },
+    {
+        "id": 700643,
+        "name": "Батарейка OPTICELL AAA, Арт. 5051009, 8шт",
+        "priceRegular": 74999,
+        "price": 50999,
+        "brand": "OPTICELL"
+    },
+    {
+        "id": 751767,
+        "name": "Робот-пылесос RED SOLUTION мощность 18Вт, Арт. R573",
+        "priceRegular": 854050,
+        "price": 499900,
+        "brand": "RED SOLUTION"
+    },
+    {
+        "id": 689182,
+        "name": "Элемент питания ENERGY BY LENTEL Alkaline battery, Арт. AAA LR03-12B",
+        "priceRegular": 56999,
+        "price": 39899,
+        "brand": "LENTEL"
+    },
+    {
+        "id": 720740,
+        "name": "Лампа накаливания 365 ДНЕЙ Шар 40Вт, Е14 теплый свет, Арт. ДШ230-40-3",
+        "priceRegular": 4799,
+        "price": 2399,
+        "brand": "365 ДНЕЙ"
+    },
+    {
+        "id": 768644,
+        "name": "Весы кухонные HOMESTAR пластиковый корпус, LCD дисплей, 14см, Арт. 104931",
+        "priceRegular": 67699,
+        "price": 51999,
+        "brand": "HOMESTAR"
+    },
+    {
+        "id": 768421,
+        "name": "Батарейка солевая для приборов с низким энергопотреблением SMARTBUY One, АА, 4шт",
+        "priceRegular": 7999,
+        "price": 7999,
+        "brand": "SMARTBUY"
+    },
+    {
+        "id": 573447,
+        "name": "Кофеварка HOMECLUB CM1091DA-CB",
+        "priceRegular": 338899,
+        "price": 146799,
+        "brand": "HOMECLUB"
+    },
+    {
+        "id": 768420,
+        "name": "Батарейка солевая SMARTBUY One, желтая, высокая энергоемкость, ААА, 4шт",
+        "priceRegular": 8199,
+        "price": 8199,
+        "brand": "SMARTBUY"
+    },
+    {
+        "id": 720925,
+        "name": "Аэрогриль RED SOLUTION COLORSENSE W261, 1500Вт",
+        "priceRegular": 1399900,
+        "price": 599900,
+        "brand": "RED SOLUTION"
+    },
+    {
+        "id": 716366,
+        "name": "Лампа накаливания HOMECLUB Шар 60Вт, Е14, теплый свет, Арт. ДШ230-60-3",
+        "priceRegular": 5999,
+        "price": 3599,
+        "brand": "HOMECLUB"
+    },
+    {
+        "id": 334352,
+        "name": "Сушилка д/обуви ТИМСОН 2426",
+        "priceRegular": 69999,
+        "price": 50999,
+        "brand": "ТИМСОН"
+    },
+    {
+        "id": 700642,
+        "name": "Батарейка OPTICELL AA, Арт. 5051008, 8шт",
+        "priceRegular": 74999,
+        "price": 50999,
+        "brand": "OPTICELL"
+    },
+    {
+        "id": 744861,
+        "name": "Батарейки OPTICELL Simply AAA, Арт. 5051013, 4шт",
+        "priceRegular": 39999,
+        "price": 24999,
+        "brand": "OPTICELL"
+    },
+    {
+        "id": 769434,
+        "name": "Весы напольные MARTA стекло, LCD-дисплей, автоотключение, Арт. MT-1676",
+        "priceRegular": 146799,
+        "price": 57699,
+        "brand": "MARTA"
+    },
+    {
+        "id": 744894,
+        "name": "Блендер погружной РЕДМОНД черный, пластик/нержавеющая сталь, 6,3х40х6,3см, Арт. RHB-2902",
+        "priceRegular": 499900,
+        "price": 269900,
+        "brand": "РЕДМОНД"
+    },
+    {
+        "id": 434809,
+        "name": "Батарейки литиевые дисковые GP Lithium CR2032, 2шт",
+        "priceRegular": 30999,
+        "price": 23999,
+        "brand": "GP"
+    },
+    {
+        "id": 741574,
+        "name": "Батарейки литиевые дисковые GP Lithium CR2032, 4шт",
+        "priceRegular": 53599,
+        "price": 35399,
+        "brand": "GP"
+    },
+    {
+        "id": 744895,
+        "name": "Мультипекарь РЕДМОНД черный, металл/бакелит, 3 съемные панели, 24х9,7х23,1см, Арт. MB1200",
+        "priceRegular": 559899,
+        "price": 403099,
+        "brand": "РЕДМОНД"
+    },
+    {
+        "id": 735354,
+        "name": "Радиатор HOMECLUB 7 секций, белый, Арт. YL-B57S-7",
+        "priceRegular": 399900,
+        "price": 199900,
+        "brand": "HOMECLUB"
+    },
+    {
+        "id": 735589,
+        "name": "Тепловентилятор HOMECLUB 2000Вт, Арт. FH103A-S",
+        "priceRegular": 199900,
+        "price": 69900,
+        "brand": "HOMECLUB"
+    },
+    {
+        "id": 516574,
+        "name": "Удлинитель сетевой HOME CLUB S 3x5 -20 без заземления без выключателя 10A",
+        "priceRegular": 59999,
+        "price": 39999,
+        "brand": null
+    },
+    {
+        "id": 712074,
+        "name": "Миксер ручной HOMECLUB белый/металл, 500Вт, Арт. MM-1635-1",
+        "priceRegular": 250699,
+        "price": 170899,
+        "brand": "HOMECLUB"
+    },
+    {
+        "id": 668219,
+        "name": "Набор для стрижки CENTEK Арт. CT-2137 Gray",
+        "priceRegular": 307699,
+        "price": 148099,
+        "brand": "CENTEK"
+    },
+    {
+        "id": 719002,
+        "name": "Разветвитель электрический ЭРА SPx-3e-W на 3 розетки с заземлением, 16А, белый, Арт. Б0053479",
+        "priceRegular": 34499,
+        "price": 29699,
+        "brand": "ЭРА"
+    },
+    {
+        "id": 750629,
+        "name": "Массажер HOMECLUB беспроводной, ИК-подогрев, автоотключение, 3 скорости, Арт. YRL-M01",
+        "priceRegular": 274899,
+        "price": 274899,
+        "brand": "HOMECLUB"
+    },
+    {
+        "id": 712259,
+        "name": "Миксер WELGOT черный/металл, 600Вт, Арт. MM-165",
+        "priceRegular": 358299,
+        "price": 228399,
+        "brand": "WELGOT"
+    },
+    {
+        "id": 479012,
+        "name": "Лампа светодиодная ОНЛАЙТ 10Вт Е14, теплый свет, шар",
+        "priceRegular": 14099,
+        "price": 5899,
+        "brand": "ОНЛАЙТ"
+    },
+    {
+        "id": 711884,
+        "name": "Лампа галогенная ЭРА G9-JCD-60-230V-CL G9 60Вт капсула, теплый белый свет, Арт. C0027370",
+        "priceRegular": 6499,
+        "price": 5899,
+        "brand": "ЭРА"
+    },
+    {
+        "id": 712312,
+        "name": "Лампа ОНЛАЙТ Свеча 15Вт Е14 теплый свет, Арт. 90452",
+        "priceRegular": 22099,
+        "price": 12799,
+        "brand": "ОНЛАЙТ"
+    },
+    {
+        "id": 546625,
+        "name": "Блинница HOMECLUB погружная, Арт. TX-20P",
+        "priceRegular": 229900,
+        "price": 149900,
+        "brand": "HOMECLUB"
+    },
+    {
+        "id": 739158,
+        "name": "Батарейки OPTICELL Specialty 2032, тип таблетка, Арт. 5060007, 4шт",
+        "priceRegular": 44999,
+        "price": 40999,
+        "brand": "OPTICELL"
+    },
+    {
+        "id": 712313,
+        "name": "Лампа ОНЛАЙТ свеча 15Вт Е27 дневной свет, Арт. 90456",
+        "priceRegular": 22099,
+        "price": 12799,
+        "brand": "ОНЛАЙТ"
+    },
+    {
+        "id": 710117,
+        "name": "Элемент питания ENERGY BY LENTEL AAA LR03-8B, 8шт",
+        "priceRegular": 40299,
+        "price": 28799,
+        "brand": "LENTEL"
+    },
+    {
+        "id": 751763,
+        "name": "Выпрямитель паровой RED SOLUTION мощность 65Вт, напряжение 220–240В, Арт. HSS015",
+        "priceRegular": 379050,
+        "price": 199900,
+        "brand": "RED SOLUTION"
+    },
+    {
+        "id": 537007,
+        "name": "Лампа светодиодная GAUSS E27 10Вт холодный, груша",
+        "priceRegular": 17999,
+        "price": 14999,
+        "brand": "GAUSS"
+    },
+    {
+        "id": 708646,
+        "name": "Лампа светодиодная ЭРА Red line LED A60-12W-865-E27 R 12Вт груша, холодный дневной свет, Арт. Б0045325",
+        "priceRegular": 13900,
+        "price": 9999,
+        "brand": "ЭРА"
+    },
+    {
+        "id": 697920,
+        "name": "Чайник HOMECLUB Strix, стекло, 1.7л, Арт. KEG5809-GS",
+        "priceRegular": 259799,
+        "price": 124199,
+        "brand": "HOMECLUB"
+    },
+    {
+        "id": 484332,
+        "name": "Плитка электрическая HOMECLUB 2 конфорки, Арт. F-012EA",
+        "priceRegular": 246299,
+        "price": 167899,
+        "brand": "HOMECLUB"
+    },
+    {
+        "id": 865469,
+        "name": "Весы кухонные RED SOLUTION напряжение 3В, 2хААА, Арт. SM725",
+        "priceRegular": 99999,
+        "price": 59999,
+        "brand": "RED SOLUTION"
+    },
+    {
+        "id": 637135,
+        "name": "Термометр HOMECLUB, Арт. IC6022",
+        "priceRegular": 91099,
+        "price": 63899,
+        "brand": "HOMECLUB"
+    },
+    {
+        "id": 515508,
+        "name": "Весы кухонные HOMECLUB в ассортименте Арт. GT-852/852P/852М/852N",
+        "priceRegular": 74900,
+        "price": 59900,
+        "brand": "HOMECLUB"
+    },
+    {
+        "id": 371746,
+        "name": "Сетевой фильтр ЭРА 5 розеток с заземлением с выключателем, 3м",
+        "priceRegular": 79999,
+        "price": 61999,
+        "brand": "ЭРА"
+    },
+    {
+        "id": 749109,
+        "name": "Светильник линейный светодиодный ЭРА L314мм, с выключателем",
+        "priceRegular": 45099,
+        "price": 45099,
+        "brand": "ЭРА"
+    },
+    {
+        "id": 215892,
+        "name": "Светильник LENTEL 4 светодиода, Арт. GL03/COS02-1-YJ102243349",
+        "priceRegular": 14799,
+        "price": 12599,
+        "brand": "LENTEL"
+    },
+    {
+        "id": 434370,
+        "name": "Электрошашлычница HOMECLUB Арт. SC-KG10N/YS-KR01A",
+        "priceRegular": 279900,
+        "price": 229900,
+        "brand": "HOMECLUB"
+    },
+    {
+        "id": 725630,
+        "name": "Набор электрических мельниц для специй PLATINUM CHOICE, Арт. DWPG04",
+        "priceRegular": 223899,
+        "price": 223899,
+        "brand": "PLATINUM CHOICE"
+    },
+    {
+        "id": 531882,
+        "name": "Тепловентилятор HOMECLUB PTC908-L, керамический",
+        "priceRegular": 279899,
+        "price": 139949,
+        "brand": "HOMECLUB"
+    },
+    {
+        "id": 743250,
+        "name": "Чайник RED SOLUTION 1850–2200Вт, Арт. G104",
+        "priceRegular": 349900,
+        "price": 199900,
+        "brand": "RED SOLUTION"
+    },
+    {
+        "id": 537293,
+        "name": "Лампа светодиодная GAUSS E14 10Вт холодный, свеча",
+        "priceRegular": 29299,
+        "price": 11699,
+        "brand": "GAUSS"
+    },
+    {
+        "id": 864273,
+        "name": "Батарейки OPTICELL Turbo Max AAA, 8шт",
+        "priceRegular": 81999,
+        "price": 48999,
+        "brand": "OPTICELL"
+    },
+    {
+        "id": 864272,
+        "name": "Батарейки OPTICELL Turbo Max AA, 8шт",
+        "priceRegular": 81999,
+        "price": 48999,
+        "brand": "OPTICELL"
+    },
+    {
+        "id": 725546,
+        "name": "Фонарь-прожектор LENTEL, Арт. COS04-BF04",
+        "priceRegular": 56999,
+        "price": 34199,
+        "brand": "LENTEL"
+    },
+    {
+        "id": 751788,
+        "name": "Массажер для глаз TENDENZA беспроводной, с дисплеем, 5Вт, Арт. TZ-MP010",
+        "priceRegular": 552299,
+        "price": 291099,
+        "brand": "TENDENZA"
+    },
+    {
+        "id": 718906,
+        "name": "Разветвитель электрический ЭРА SPx-2e-W на 2 розетки с заземлением, 16А, белый, Арт. Б0053478",
+        "priceRegular": 28799,
+        "price": 24199,
+        "brand": "ЭРА"
+    },
+    {
+        "id": 864397,
+        "name": "Чайник электрический ERGOLUX 1.8л, 1600ВТ, LED-подсветка, быстрый нагрев, Арт. 14923",
+        "priceRegular": 167899,
+        "price": 167899,
+        "brand": "ERGOLUX"
+    },
+    {
+        "id": 716355,
+        "name": "Кабель LENTEL Type-C-Type-C, 1м, 5А, 100Вт, быстрая зарядка, Арт. TS-CA02",
+        "priceRegular": 52199,
+        "price": 52199,
+        "brand": "LENTEL"
+    },
+    {
+        "id": 242738,
+        "name": "Электроплитка ОТЛИЧНАЯ ЦЕНА F-010 одноконфорочная",
+        "priceRegular": 79799,
+        "price": 74099,
+        "brand": "ОТЛИЧНАЯ ЦЕНА"
+    },
+    {
+        "id": 689179,
+        "name": "Элемент питания ENERGY BY LENTEL Alkaline battery, Арт. AAA LR03-2B",
+        "priceRegular": 12499,
+        "price": 9199,
+        "brand": "LENTEL"
+    },
+    {
+        "id": 434307,
+        "name": "Тепловентилятор 365 ДНЕЙ 2000Вт FH103A/FH103A-S",
+        "priceRegular": 199900,
+        "price": 69900,
+        "brand": "365 ДНЕЙ"
+    },
+    {
+        "id": 709422,
+        "name": "Прибор для выпечки WELGOT 3в1, Арт. H402",
+        "priceRegular": 359900,
+        "price": 249900,
+        "brand": "WELGOT"
+    },
+    {
+        "id": 738553,
+        "name": "Утюг RED SOLUTION напряжение 220–240В, 50/60Гц, мощность 2200Вт, Арт. I286",
+        "priceRegular": 329909,
+        "price": 199900,
+        "brand": "RED SOLUTION"
+    },
+    {
+        "id": 667139,
+        "name": "Швабра паровая KITFORT Арт. КТ-1006",
+        "priceRegular": 649900,
+        "price": 449900,
+        "brand": "KITFORT"
+    },
+    {
+        "id": 749836,
+        "name": "Массажер перкуссионный HOMECLUB Oriental, с дисплеем, функция подогрева, 9 скоростей, Арт. MU8000S2",
+        "priceRegular": 435899,
+        "price": 435899,
+        "brand": "HOMECLUB"
+    },
+    {
+        "id": 721560,
+        "name": "Чайник HOMECLUB металлический, 1800Вт, 2.3л, Арт. KL-1926",
+        "priceRegular": 191999,
+        "price": 112899,
+        "brand": "HOMECLUB"
+    },
+    {
+        "id": 573941,
+        "name": "Электрогриль HOMECLUB SLG6001",
+        "priceRegular": 549900,
+        "price": 299900,
+        "brand": "HOMECLUB"
+    },
+    {
+        "id": 712244,
+        "name": "Лампа ОНЛАЙТ шарик 15Вт Е14 теплый свет, Арт. 90458",
+        "priceRegular": 21899,
+        "price": 12699,
+        "brand": "ОНЛАЙТ"
+    },
+    {
+        "id": 708882,
+        "name": "Лампа GENERICA LED софит 10Вт, 230В, 6500К, цоколь GU5.3, Арт. LL-MR16-10-230-65-GU5-G",
+        "priceRegular": 16099,
+        "price": 9199,
+        "brand": "GENERICA"
+    },
+    {
+        "id": 708270,
+        "name": "Сетевой фильтр ЭРА 3м, 10А, 4 розетки с USB, Арт. Б0059573",
+        "priceRegular": 158099,
+        "price": 96099,
+        "brand": "ЭРА"
+    },
+    {
+        "id": 736655,
+        "name": "Удлинитель ОНЛАЙТ OPE-S-03-300-E-3x0,75, Арт. 90517",
+        "priceRegular": 56999,
+        "price": 46799,
+        "brand": "ОНЛАЙТ"
+    },
+    {
+        "id": 30878,
+        "name": "Батарейки алкалиновые GP Super Alkaline D LR20/13A, 2шт",
+        "priceRegular": 21599,
+        "price": 11499,
+        "brand": "GP"
+    },
+    {
+        "id": 708890,
+        "name": "Лампа GENERICA LED софит 10Вт, 230В, 3000К, цоколь GU5.3, Арт. LL-MR16-10-230-30-GU5-G",
+        "priceRegular": 16099,
+        "price": 9199,
+        "brand": "GENERICA"
+    },
+    {
+        "id": 881580,
+        "name": "Батарейки CAMELION ААА, напряжение 1,5В, емкость 2700мАч, Арт. 14134, 8шт",
+        "priceRegular": 40999,
+        "price": 29299,
+        "brand": "CAMELION"
+    },
+    {
+        "id": 708899,
+        "name": "Лампа GENERICA LED таблетка 12Вт, 230В, 6500К, цоколь GX53, Арт. LL-T80-12-230-65-GX53-G",
+        "priceRegular": 18399,
+        "price": 10399,
+        "brand": "GENERICA"
+    },
+    {
+        "id": 697918,
+        "name": "Утюг HOMECLUB, Арт. SW-607",
+        "priceRegular": 259900,
+        "price": 149900,
+        "brand": "HOMECLUB"
+    },
+    {
+        "id": 718907,
+        "name": "Разветвитель электрический ЭРА SP-4-USB-B на 4 розетки+2xUSB, 2400mA, без заземления, 10А, черный, Арт. Б0049536",
+        "priceRegular": 91199,
+        "price": 70699,
+        "brand": "ЭРА"
+    },
+    {
+        "id": 792430,
+        "name": "Удлинитель сетевой GENERICA У03В 3 места 2P+PE/1, 5м 3х1мм2 10А/250В 1,5м, Арт. WYP10-10-03-D15-ZK-G",
+        "priceRegular": 45999,
+        "price": 40299,
+        "brand": "GENERICA"
+    },
+    {
+        "id": 549218,
+        "name": "Наушники GAL с микрофоном, Арт. HM-080/HS-070",
+        "priceRegular": 25199,
+        "price": 22999,
+        "brand": "GAL"
+    },
+    {
+        "id": 708641,
+        "name": "Лампа светодиодная ЭРА Std LED B35-11W-827-E14 11Вт свеча, теплый белый свет, Арт. Б0032980",
+        "priceRegular": 15999,
+        "price": 12699,
+        "brand": "ЭРА"
+    },
+    {
+        "id": 888011,
+        "name": "Батарейки CAMELION CR2025 BL-1 (CR2025-BP1, литиевая, 3В), Арт. 3067",
+        "priceRegular": 11299,
+        "price": 11299,
+        "brand": "CAMELION"
+    },
+    {
+        "id": 708476,
+        "name": "Лампа светодиодная ЭРА Std LED B35-11W-840-E14 11Вт свеча, нейтральный белый свет, Арт. Б0032982",
+        "priceRegular": 16199,
+        "price": 12799,
+        "brand": "ЭРА"
+    },
+    {
+        "id": 712276,
+        "name": "Лампа ОНЛАЙТ Свеча 15Вт Е27 теплый свет, Арт. 90455",
+        "priceRegular": 21699,
+        "price": 12599,
+        "brand": "ОНЛАЙТ"
+    },
+    {
+        "id": 709835,
+        "name": "Элемент питания ЛЕНТА/ENERGY LR43, 10шт",
+        "priceRegular": 22999,
+        "price": 11499,
+        "brand": "ENERGY"
+    },
+    {
+        "id": 710035,
+        "name": "Элемент питания ENERGY BY LENTEL CR2016-2B, 2шт",
+        "priceRegular": 23199,
+        "price": 11299,
+        "brand": "LENTEL"
+    },
+    {
+        "id": 884391,
+        "name": "Увлажнитель воздуха РЕДМОНД белый, пластик, 19х24,5х19см, Арт. HF2212",
+        "priceRegular": 447899,
+        "price": 335899,
+        "brand": "РЕДМОНД"
+    },
+    {
+        "id": 691948,
+        "name": "Точилка для ножей HOMEСLUB электрическая, Арт. KL-227B",
+        "priceRegular": 227899,
+        "price": 153799,
+        "brand": null
+    },
+    {
+        "id": 215891,
+        "name": "Фонарь налобный светодиодный LENTEL GL02, 7 светодиодов",
+        "priceRegular": 39899,
+        "price": 23999,
+        "brand": "LENTEL"
+    },
+    {
+        "id": 570425,
+        "name": "Массажер HOMECLUB NM001",
+        "priceRegular": 149900,
+        "price": 59900,
+        "brand": "HOMECLUB"
+    },
+    {
+        "id": 693744,
+        "name": "Миксер планетарный RED Evolution RFM-538/RFM-5393",
+        "priceRegular": 1329800,
+        "price": 1329800,
+        "brand": "RED"
+    },
+    {
+        "id": 711946,
+        "name": "Лампа галогенная ЭРА GU5.3-MR16-35W-12V-CL GU5.3 35Вт софит теплый белый свет, Арт. C0027355",
+        "priceRegular": 11399,
+        "price": 5999,
+        "brand": "ЭРА"
+    },
+    {
+        "id": 537106,
+        "name": "Лампа светодиодная GAUSS E27 10Вт теплый, груша",
+        "priceRegular": 17999,
+        "price": 14999,
+        "brand": "GAUSS"
+    },
+    {
+        "id": 833260,
+        "name": "Чайник стеклянный РЕДМОНД белый, стекло/пластик, 20,5х24,7х14,6см, Арт. KG272",
+        "priceRegular": 338899,
+        "price": 225899,
+        "brand": "РЕДМОНД"
+    },
+    {
+        "id": 744769,
+        "name": "Кухонный комбайн HOMECLUB 9в1: шинковка, терка, нарезка фри, измельчение, смешивание, соковыжималка, Арт. FP419",
+        "priceRegular": 515099,
+        "price": 391899,
+        "brand": "HOMECLUB"
+    },
+    {
+        "id": 716351,
+        "name": "Сетевое зарядное устройство LENTEL 20Вт, Type-C, Арт. MUFS23",
+        "priceRegular": 54099,
+        "price": 35699,
+        "brand": "LENTEL"
+    },
+    {
+        "id": 749110,
+        "name": "Светильник линейный светодиодный ЭРА L574мм, с выключателем",
+        "priceRegular": 56399,
+        "price": 56399,
+        "brand": "ЭРА"
+    },
+    {
+        "id": 742387,
+        "name": "Насадки сменные для электрической зубной щетки детские ORAL-B PRO Kids Chameleon, 4шт",
+        "priceRegular": 246399,
+        "price": 156799,
+        "brand": "ORAL-B"
+    },
+    {
+        "id": 770883,
+        "name": "Прибор для выпечки POLARIS 5 панелей: сэндвич, гриль, венская вафля, орешки, тонкая вафля, черный, Арт. PST 1005",
+        "priceRegular": 485799,
+        "price": 440599,
+        "brand": "POLARIS"
+    },
+    {
+        "id": 750587,
+        "name": "Утюг BRAUN синий, 29x12x14см, мощность, 2400Вт, Арт. FI3194BK",
+        "priceRegular": 797899,
+        "price": 455899,
+        "brand": "BRAUN"
+    },
+    {
+        "id": 516628,
+        "name": "Удлинитель сетевой HOME CLUB S 3x10-Z -20 с заземлением без выключателя 10A",
+        "priceRegular": 99909,
+        "price": 79900,
+        "brand": null
+    },
+    {
+        "id": 720711,
+        "name": "Лампа накаливания 365 ДНЕЙ Шар 40Вт, Е27 теплый свет, Арт. ДШ230-40-1",
+        "priceRegular": 4799,
+        "price": 2399,
+        "brand": "365 ДНЕЙ"
+    },
+    {
+        "id": 744455,
+        "name": "Утюг HYUNDAI 3000Вт, в ассортименте",
+        "priceRegular": 515099,
+        "price": 347099,
+        "brand": "HYUNDAI"
+    },
+    {
+        "id": 708857,
+        "name": "Лампа GENERICA LED софит 8Вт, 230В, 3000К, цоколь GU5.3, Арт., Арт. LL-MR16-08-230-30-GU5-G",
+        "priceRegular": 11699,
+        "price": 7199,
+        "brand": "GENERICA"
+    },
+    {
+        "id": 697295,
+        "name": "Робот-пылесос WELGOT, Арт. 690604B",
+        "priceRegular": 1139899,
+        "price": 1139899,
+        "brand": "WELGOT"
+    },
+    {
+        "id": 708619,
+        "name": "Лампа светодиодная ЭРА Std LED R50-6W-840-E14 6Вт рефлектор нейтральный белый свет, Арт. Б0020556",
+        "priceRegular": 19899,
+        "price": 11699,
+        "brand": "ЭРА"
+    },
+    {
+        "id": 697695,
+        "name": "Массажер перкуссионный HOMECLUB 4 насадки, 6 скоростей, Арт. D3973-1",
+        "priceRegular": 249900,
+        "price": 149900,
+        "brand": "HOMECLUB"
+    },
+    {
+        "id": 693276,
+        "name": "Гриль RED Evolution SteakPRO RGM-M81/Solution SteakPRO G807D",
+        "priceRegular": 1329800,
+        "price": 749900,
+        "brand": "RED"
+    },
+    {
+        "id": 438393,
+        "name": "Отпариватель HOMECLUB KG3203",
+        "priceRegular": 559899,
+        "price": 403099,
+        "brand": "HOMECLUB"
+    },
+    {
+        "id": 751792,
+        "name": "Швабра паровая RED SOLUTION Fusion, мощность 1250Вт, Арт. S923",
+        "priceRegular": 854050,
+        "price": 499900,
+        "brand": "RED SOLUTION"
+    },
+    {
+        "id": 609925,
+        "name": "Насадка для электрической зубной щетки ORAL-B Sensitive Clean EB60, 4шт",
+        "priceRegular": 214499,
+        "price": 160099,
+        "brand": "ORAL-B"
+    },
+    {
+        "id": 697300,
+        "name": "Блендер WELGOT стационарный, Арт. BL823",
+        "priceRegular": 499900,
+        "price": 299900,
+        "brand": "WELGOT"
+    },
+    {
+        "id": 708475,
+        "name": "Лампа светодиодная ЭРА Std LED R50-6W-827-E14 6Вт рефлектор теплый белый свет, Арт. Б0028489",
+        "priceRegular": 19899,
+        "price": 11699,
+        "brand": "ЭРА"
+    },
+    {
+        "id": 660667,
+        "name": "Тостер KITFORT Арт. КТ-2047, КТ-2048",
+        "priceRegular": 429299,
+        "price": 378999,
+        "brand": "KITFORT"
+    },
+    {
+        "id": 751758,
+        "name": "Отпариватель вертикальный RED SOLUTION мощность 1900Вт, быстрый разогрев, Арт. GFS3002",
+        "priceRegular": 1139050,
+        "price": 499900,
+        "brand": "RED SOLUTION"
+    },
+    {
+        "id": 515367,
+        "name": "Весы напольные HOMECLUB GT-973/973N/973P",
+        "priceRegular": 115899,
+        "price": 69499,
+        "brand": "HOMECLUB"
+    },
+    {
+        "id": 864271,
+        "name": "Батарейки OPTICELL Turbo Max AAA, 4шт",
+        "priceRegular": 42999,
+        "price": 34999,
+        "brand": "OPTICELL"
+    },
+    {
+        "id": 119745,
+        "name": "Сетевой фильтр ФОТОН 16-35ЕS, 5 розеток, 3м, 16А, с выключателем, с заземлением, в ассортименте",
+        "priceRegular": 137899,
+        "price": 87399,
+        "brand": "ФОТОН"
+    },
+    {
+        "id": 737398,
+        "name": "Лента светодиодная HOMECLUB RGB 10м, Bluetooth, 24Вт, IP20, 300 LED, Арт. F-LR04001",
+        "priceRegular": 150299,
+        "price": 79099,
+        "brand": "HOMECLUB"
+    },
+    {
+        "id": 748173,
+        "name": "Лампа светодиодная HOMECLUB софит 8Вт GU5.3 нейтральный свет, Арт. LED-MR16-8GU5.340",
+        "priceRegular": 12399,
+        "price": 12399,
+        "brand": "HOMECLUB"
+    },
+    {
+        "id": 534080,
+        "name": "Весы напольные HOMECLUB диагностические",
+        "priceRegular": 146799,
+        "price": 115199,
+        "brand": "HOMECLUB"
+    },
+    {
+        "id": 647089,
+        "name": "Набор для вина HOMECLUB электрический штопор, вакуумная пробка, аэратор Арт. MGS-KB1-602103",
+        "priceRegular": 99900,
+        "price": 99900,
+        "brand": "HOMECLUB"
+    },
+    {
+        "id": 733830,
+        "name": "Массажер перкуссионный ECIPPO Travel, 5 скоростей, 3 насадки, Арт. MU8000S3",
+        "priceRegular": 554899,
+        "price": 554899,
+        "brand": "ECIPPO"
+    },
+    {
+        "id": 731158,
+        "name": "Лампочка светодиодная ЭРА STD LED T25-5W-CORN-827/840-E14, 5Вт, белый свет",
+        "priceRegular": 29299,
+        "price": 11699,
+        "brand": "ЭРА"
+    },
+    {
+        "id": 728919,
+        "name": "Насадка для электрической зубной щетки ORAL-B CrossAction EB50RB, 2шт",
+        "priceRegular": 149499,
+        "price": 109999,
+        "brand": "ORAL-B"
+    },
+    {
+        "id": 119748,
+        "name": "Удлинитель сетевой ФОТОН 16-55ЕS, 5м, 5 розеток, 16А, с выключением, с заземлением, белый/черный",
+        "priceRegular": 160899,
+        "price": 105799,
+        "brand": "ФОТОН"
+    },
+    {
+        "id": 768434,
+        "name": "Чайник RED SOLUTION мощность 2000Вт, напряжение 220–240В, 50/60Гц, Арт. KM106",
+        "priceRegular": 489900,
+        "price": 199900,
+        "brand": "RED SOLUTION"
+    },
+    {
+        "id": 708620,
+        "name": "Лампа светодиодная ЭРА Std LED B35-11W-860-E14 11Вт свеча, холодный дневной свет, Арт. Б0032984",
+        "priceRegular": 15999,
+        "price": 12699,
+        "brand": "ЭРА"
+    },
+    {
+        "id": 864270,
+        "name": "Батарейки OPTICELL Turbo Max AA, 4шт",
+        "priceRegular": 42999,
+        "price": 34999,
+        "brand": "OPTICELL"
+    },
+    {
+        "id": 722536,
+        "name": "Сетевое зарядное устройство Lentel 45Вт, USB+TypeC, Арт. TST-BD04",
+        "priceRegular": 159499,
+        "price": 104899,
+        "brand": null
+    },
+    {
+        "id": 712261,
+        "name": "Блендер стационарный HOMECLUB 2в1, дополнительная насадка мельница для кофе и специй, 600Вт, Арт. MUM202B",
+        "priceRegular": 279900,
+        "price": 149900,
+        "brand": "HOMECLUB"
+    },
+    {
+        "id": 741165,
+        "name": "Мультиварка RED SOLUTION электронная сенсорная, 860Вт, Арт. M4100",
+        "priceRegular": 1099909,
+        "price": 599900,
+        "brand": "RED SOLUTION"
+    },
+    {
+        "id": 744893,
+        "name": "Блендер погружной РЕДМОНД белый, пластик/нержавеющая сталь, 6,6х39х6,6см, Арт. BH407",
+        "priceRegular": 899900,
+        "price": 649900,
+        "brand": "РЕДМОНД"
+    },
+    {
+        "id": 720671,
+        "name": "СВЧ-печь YAMATSU, Арт. P70T20P-V4",
+        "priceRegular": 689899,
+        "price": 574899,
+        "brand": null
+    },
+    {
+        "id": 770881,
+        "name": "Мясорубка POLARIS черная, Арт. PMG 1896 RUS",
+        "priceRegular": 564899,
+        "price": 508399,
+        "brand": "POLARIS"
+    },
+    {
+        "id": 531049,
+        "name": "Электрокипятильник МАТРЁНА МА-036 1,5 кВт Арт. 006909",
+        "priceRegular": 29799,
+        "price": 26499,
+        "brand": "МАТРЁНА"
+    },
+    {
+        "id": 495372,
+        "name": "Устройство зарядное GP Е411, с 4 аккумуляторами, АА2700",
+        "priceRegular": 242900,
+        "price": 169900,
+        "brand": "GP"
+    },
+    {
+        "id": 748168,
+        "name": "Лампа светодиодная HOMECLUB свеча 10Вт E14 нейтральный свет, Арт. LED-C39-10E1440",
+        "priceRegular": 11699,
+        "price": 11699,
+        "brand": "HOMECLUB"
+    },
+    {
+        "id": 741180,
+        "name": "Чайник RED SOLUTION 1500Вт, 1.5л, пластик, стекло, Арт. G125D",
+        "priceRegular": 499900,
+        "price": 499900,
+        "brand": "RED SOLUTION"
+    },
+    {
+        "id": 733777,
+        "name": "Отпариватель ручной ECIPPO Travel, 800Вт, Арт. T02",
+        "priceRegular": 559899,
+        "price": 223899,
+        "brand": "ECIPPO"
+    },
+    {
+        "id": 546646,
+        "name": "Бутербродница HOMECLUB, Арт. TXS-081/H106",
+        "priceRegular": 199900,
+        "price": 99900,
+        "brand": "HOMECLUB"
+    },
+    {
+        "id": 749219,
+        "name": "Кабель GAL CU-5461 Type C – Type C, 5А",
+        "priceRegular": 52199,
+        "price": 41799,
+        "brand": "GAL"
+    },
+    {
+        "id": 567211,
+        "name": "Утюг POLARIS PIR 2483K/2487АК/2415K",
+        "priceRegular": 349900,
+        "price": 199999,
+        "brand": "POLARIS"
+    },
+    {
+        "id": 572514,
+        "name": "Чайник REDMOND Loft стеклянный, Арт. RK-G191",
+        "priceRegular": 299900,
+        "price": 249900,
+        "brand": "RED"
+    },
+    {
+        "id": 725773,
+        "name": "Фонарь ручной LENTEL, Арт. COS02-1-YJ25624012",
+        "priceRegular": 90399,
+        "price": 67799,
+        "brand": "LENTEL"
+    },
+    {
+        "id": 697110,
+        "name": "Паровая гладильная система WELGOT, Арт. MG-926",
+        "priceRegular": 903899,
+        "price": 508399,
+        "brand": "WELGOT"
+    },
+    {
+        "id": 770864,
+        "name": "Утюг POLARIS покрытие подошвы PRO 6 X-Slide Ceramic, черный, Арт. PIR 2484K",
+        "priceRegular": 341899,
+        "price": 250699,
+        "brand": "POLARIS"
+    },
+    {
+        "id": 631266,
+        "name": "Мультиварка POLARIS чаша 5л, PMC 0578AD",
+        "priceRegular": 649900,
+        "price": 509900,
+        "brand": "POLARIS"
+    },
+    {
+        "id": 708648,
+        "name": "Лампа светодиодная ЭРА Std LED P45-11W-860-E27 11Вт шар, холодный дневной свет, Арт. Б0032991",
+        "priceRegular": 16299,
+        "price": 11699,
+        "brand": "ЭРА"
+    },
+    {
+        "id": 708883,
+        "name": "Лампа GENERICA LED софит 8Вт, 230В, 4000К, цоколь GU10, Арт. LL-PAR16-08-230-40-GU10-G",
+        "priceRegular": 11699,
+        "price": 7099,
+        "brand": "GENERICA"
+    },
+    {
+        "id": 693277,
+        "name": "Пылесос вертикальный RED Evolution RV-UR383",
+        "priceRegular": 1329800,
+        "price": 649900,
+        "brand": "RED"
+    },
+    {
+        "id": 751774,
+        "name": "Миксер планетарный RED SOLUTION Fusion, мощность 900–1200Вт, 220–240В, Арт. PM5399",
+        "priceRegular": 1234050,
+        "price": 599900,
+        "brand": "RED SOLUTION"
+    },
+    {
+        "id": 681931,
+        "name": "Бритва электрическая POLARIS Wet&dry PRO 5 blades, Арт. PMR 0305R/0304R",
+        "priceRegular": 299900,
+        "price": 199900,
+        "brand": "POLARIS"
+    },
+    {
+        "id": 710152,
+        "name": "Элемент питания ENERGY BY LENTEL D LR20-2B, 2шт",
+        "priceRegular": 45599,
+        "price": 35399,
+        "brand": "LENTEL"
+    },
+    {
+        "id": 696057,
+        "name": "Чайник WELGOT с дисплеем, стекло, пластик, 1.7л, Арт. HHB8717D",
+        "priceRegular": 388399,
+        "price": 388399,
+        "brand": "WELGOT"
+    },
+    {
+        "id": 573568,
+        "name": "Тостер HOMECLUB TA01305-GS",
+        "priceRegular": 209900,
+        "price": 209900,
+        "brand": "HOMECLUB"
+    },
+    {
+        "id": 97948,
+        "name": "Батарейки алкалиновые GP Super Alkaline С (LR14/14A), 2шт",
+        "priceRegular": 44999,
+        "price": 33999,
+        "brand": "GP"
+    },
+    {
+        "id": 769435,
+        "name": "Весы напольные, Арт. MT-1682/LU-1334",
+        "priceRegular": 214599,
+        "price": 92599,
+        "brand": null
+    },
+    {
+        "id": 722819,
+        "name": "Батарейки OPTICELL Basic D, Арт. 5051005, 2шт",
+        "priceRegular": 79999,
+        "price": 61999,
+        "brand": "OPTICELL"
+    },
+    {
+        "id": 749515,
+        "name": "Весы напольные HOMECLUB Oriental, 2xAAA, 3–180кг, LED-дисплей, Арт. BS-C01",
+        "priceRegular": 131899,
+        "price": 131899,
+        "brand": "HOMECLUB"
+    },
+    {
+        "id": 749221,
+        "name": "Кабель GAL CU-6163 Type-C – 8 pin, 3А, силикон, 1м",
+        "priceRegular": 35999,
+        "price": 28999,
+        "brand": "GAL"
+    },
+    {
+        "id": 725662,
+        "name": "Фонарь налобный LENTEL, Арт. COS04-BF10",
+        "priceRegular": 59899,
+        "price": 45199,
+        "brand": "LENTEL"
+    },
+    {
+        "id": 716233,
+        "name": "Сетевое зарядное устройство LENTEL 18Вт, USB, Арт. C-IP065",
+        "priceRegular": 57999,
+        "price": 46399,
+        "brand": "LENTEL"
+    },
+    {
+        "id": 686206,
+        "name": "Кофеварка рожковая WELGOT, Арт. CM8500A-GS",
+        "priceRegular": 895899,
+        "price": 559899,
+        "brand": "WELGOT"
+    },
+    {
+        "id": 743349,
+        "name": "Чайник электрический WELGOT 1.8л, 2200Вт, Strix, Арт. BST-RK01",
+        "priceRegular": 389900,
+        "price": 249900,
+        "brand": "WELGOT"
+    },
+    {
+        "id": 710017,
+        "name": "Кабель AXXA HDMI-HDMI version 2.0 4K/60Hz, 2м, черный, Арт. 7271",
+        "priceRegular": 54999,
+        "price": 42999,
+        "brand": "AXXA"
+    },
+    {
+        "id": 381758,
+        "name": "Аккумулятор GP АА 1000 мАч, 2шт",
+        "priceRegular": 48299,
+        "price": 44899,
+        "brand": "GP"
+    },
+    {
+        "id": 748153,
+        "name": "Лампа светодиодная HOMECLUB шар 5Вт E14 холодный свет, Арт. LED-G45-5E1465",
+        "priceRegular": 9099,
+        "price": 9099,
+        "brand": "HOMECLUB"
+    },
+    {
+        "id": 304894,
+        "name": "Фонарь LENTEL, Арт. GL518-A/COS04-256240120",
+        "priceRegular": 82499,
+        "price": 57699,
+        "brand": "LENTEL"
+    },
+    {
+        "id": 519678,
+        "name": "Наушники GAL TWS TWS TW-2500/4050/3600",
+        "priceRegular": 158099,
+        "price": 82299,
+        "brand": "GAL"
+    },
+    {
+        "id": 735743,
+        "name": "Мясорубка WELGOT 5в1 2200Вт, Арт. MG5025C-GS",
+        "priceRegular": 599900,
+        "price": 349900,
+        "brand": "WELGOT"
+    },
+    {
+        "id": 748159,
+        "name": "Лампа светодиодная HOMECLUB свеча 5Вт E27 теплый свет, Арт. LED-C37-5E2727",
+        "priceRegular": 9099,
+        "price": 9099,
+        "brand": "HOMECLUB"
+    },
+    {
+        "id": 881579,
+        "name": "Батарейки CAMELION АА, напряжение 1,5В, емкость 2700мАч, Арт. 14133, 8шт",
+        "priceRegular": 40999,
+        "price": 29299,
+        "brand": "CAMELION"
+    },
+    {
+        "id": 654843,
+        "name": "Светильник-ночник IEK 005, овал, 220В",
+        "priceRegular": 20999,
+        "price": 14900,
+        "brand": "IEK"
+    },
+    {
+        "id": 567659,
+        "name": "Наушники беспроводные GAL TWS TW-2800/3005",
+        "priceRegular": 162799,
+        "price": 92699,
+        "brand": "GAL"
+    },
+    {
+        "id": 748160,
+        "name": "Лампа светодиодная HOMECLUB шар 5Вт E27 нейтральный свет, Арт. LED-G45-5E2740",
+        "priceRegular": 9099,
+        "price": 9099,
+        "brand": "HOMECLUB"
+    },
+    {
+        "id": 748055,
+        "name": "Лампа светодиодная HOMECLUB свеча 5Вт E14 теплый свет, Арт. LED-C37-5E1427",
+        "priceRegular": 9099,
+        "price": 9099,
+        "brand": "HOMECLUB"
+    },
+    {
+        "id": 748057,
+        "name": "Лампа светодиодная HOMECLUB шар 5Вт E27 холодный свет, Арт. LED-G45-5E2765",
+        "priceRegular": 9099,
+        "price": 9099,
+        "brand": "HOMECLUB"
+    },
+    {
+        "id": 748154,
+        "name": "Лампа светодиодная HOMECLUB шар 5Вт E27 теплый свет, Арт. LED-G45-5E2727",
+        "priceRegular": 9099,
+        "price": 9099,
+        "brand": "HOMECLUB"
+    },
+    {
+        "id": 749225,
+        "name": "Кабель GAL CU-2404/5477 USB A – Type-C, 3А, нейлон, 1м",
+        "priceRegular": 40999,
+        "price": 30499,
+        "brand": "GAL"
+    },
+    {
+        "id": 749213,
+        "name": "Кабель GAL CU-5404 USB A – 8 pin, 3A, текстиль, 2м",
+        "priceRegular": 49999,
+        "price": 29299,
+        "brand": "GAL"
+    },
+    {
+        "id": 720927,
+        "name": "Термокружка RED SOLUTION COLORSENSE M11, 350мл",
+        "priceRegular": 139900,
+        "price": 49900,
+        "brand": "RED SOLUTION"
+    },
+    {
+        "id": 748152,
+        "name": "Лампа светодиодная HOMECLUB свеча 5Вт E14 нейтральный свет, Арт. LED-C37-5E1440",
+        "priceRegular": 9099,
+        "price": 9099,
+        "brand": "HOMECLUB"
+    },
+    {
+        "id": 709423,
+        "name": "Мультиварка WELGOT керамическая чаша 5л, 16 программ, Арт. MUM3",
+        "priceRegular": 919899,
+        "price": 459899,
+        "brand": "WELGOT"
+    },
+    {
+        "id": 711986,
+        "name": "Лампа галогенная ЭРА G9-JCD-40-230V-CL G9 40Вт капсула, теплый белый свет, Арт. C0027378",
+        "priceRegular": 5399,
+        "price": 5399,
+        "brand": "ЭРА"
+    },
+    {
+        "id": 654850,
+        "name": "Светильник-ночник IEK 008, круг RGB и белый цвет, 220В",
+        "priceRegular": 41099,
+        "price": 35399,
+        "brand": "IEK"
+    },
+    {
+        "id": 722805,
+        "name": "Зубная щетка электрическая детская LONGA VITA Paw Patrol 2 насадки, 3+, KAB-3, в ассортименте",
+        "priceRegular": 128799,
+        "price": 106399,
+        "brand": "LONGA VITA"
+    },
+    {
+        "id": 721550,
+        "name": "Массажер для шеи HOMECLUB, Арт. B300",
+        "priceRegular": 268699,
+        "price": 179099,
+        "brand": "HOMECLUB"
+    },
+    {
+        "id": 443904,
+        "name": "Наушники GAL с микрофоном, белый Арт. HM-060WT",
+        "priceRegular": 39999,
+        "price": 30999,
+        "brand": "GAL"
+    },
+    {
+        "id": 776572,
+        "name": "Батарейка CAMELION Plus Alkaline LR03 BP2 ААА 1.5В",
+        "priceRegular": 12999,
+        "price": 9599,
+        "brand": "CAMELION"
+    },
+    {
+        "id": 685583,
+        "name": "Колонка портативная LENTEL Кот, Арт. OS-932B",
+        "priceRegular": 139099,
+        "price": 83599,
+        "brand": "LENTEL"
+    },
+    {
+        "id": 720672,
+        "name": "СВЧ-печь WELGOT, Арт. P70T20EL-CF",
+        "priceRegular": 919899,
+        "price": 712899,
+        "brand": "WELGOT"
+    },
+    {
+        "id": 746753,
+        "name": "Утюг РЕДМОНД белый/голубой, пластик/керамика, Арт. RI-C278",
+        "priceRegular": 299900,
+        "price": 199900,
+        "brand": "РЕДМОНД"
+    },
+    {
+        "id": 866128,
+        "name": "Блендер TENDENZA мощность 300Вт, нож 2 лезвия, съемная насадка, Арт. TZ-HB002",
+        "priceRegular": 101699,
+        "price": 101699,
+        "brand": "TENDENZA"
+    },
+    {
+        "id": 748052,
+        "name": "Лампа галогеновая HOMECLUB софит 35Вт GU5.3 теплый свет, Арт. HAL-MR16-35GU5.327",
+        "priceRegular": 10199,
+        "price": 10199,
+        "brand": "HOMECLUB"
+    },
+    {
+        "id": 748166,
+        "name": "Лампа светодиодная HOMECLUB софит 7Вт GU10 теплый свет, Арт. LED-MRG-7GU1027",
+        "priceRegular": 12399,
+        "price": 12399,
+        "brand": "HOMECLUB"
+    },
+    {
+        "id": 748180,
+        "name": "Лампа светодиодная HOMECLUB софит 7Вт GU10 нейтральный свет, Арт. LED-MRG-7GU1040",
+        "priceRegular": 12399,
+        "price": 12399,
+        "brand": "HOMECLUB"
+    },
+    {
+        "id": 701328,
+        "name": "Батарейка алкалиновая GP 27A (MN27) 12V",
+        "priceRegular": 28099,
+        "price": 18799,
+        "brand": "GP"
+    },
+    {
+        "id": 862857,
+        "name": "Удлинитель электрический ЭРА рулетка, без заземления, 3 розетки, 3м, ШВВП 2x0,75мм2, 6А",
+        "priceRegular": 56999,
+        "price": 56999,
+        "brand": "ЭРА"
+    },
+    {
+        "id": 712264,
+        "name": "Весы кухонные HOMECLUB металл, Арт. MU0913",
+        "priceRegular": 172399,
+        "price": 91899,
+        "brand": "HOMECLUB"
+    },
+    {
+        "id": 381759,
+        "name": "Аккумулятор GP AAA 400 мАч, 2шт",
+        "priceRegular": 41799,
+        "price": 34999,
+        "brand": "GP"
+    },
+    {
+        "id": 628031,
+        "name": "Кофемолка HOMECLUB Z3021",
+        "priceRegular": 195399,
+        "price": 137899,
+        "brand": "HOMECLUB"
+    },
+    {
+        "id": 220543,
+        "name": "Зубная щетка электрическая COLGATE 360 Sonic Древесный уголь, на батарейках, мягкая",
+        "priceRegular": 162799,
+        "price": 114999,
+        "brand": "COLGATE"
+    },
+    {
+        "id": 539608,
+        "name": "Утюг HOMECLUB SW-401",
+        "priceRegular": 338899,
+        "price": 146799,
+        "brand": "HOMECLUB"
+    },
+    {
+        "id": 744892,
+        "name": "Пылесос вертикальный РЕДМОНД черный, сухая уборка, 108х23х21см, Арт. RV-UR371",
+        "priceRegular": 1016899,
+        "price": 734399,
+        "brand": "РЕДМОНД"
+    },
+    {
+        "id": 716360,
+        "name": "Сетевое зарядное устройство LENTEL 12Вт, USB/Type-C, Арт. MUFS22",
+        "priceRegular": 74799,
+        "price": 58699,
+        "brand": "LENTEL"
+    },
+    {
+        "id": 743157,
+        "name": "Блендер погружной SWISS DIAMOND 1200Вт, турбо-режим,12 скоростей, лезвия титан, Арт. 20000000806",
+        "priceRegular": 695899,
+        "price": 347899,
+        "brand": "SWISS DIAMOND"
+    },
+    {
+        "id": 736697,
+        "name": "Кабель для зарядки GAL Type C-Type C, прозрачный коннектор, 3A, 2м, Арт. CU-5373",
+        "priceRegular": 92699,
+        "price": 69499,
+        "brand": "GAL"
+    },
+    {
+        "id": 737551,
+        "name": "Пылесос-робот RED SOLUTION дистанционный, Арт. RV-RL6000S",
+        "priceRegular": 1999909,
+        "price": 899900,
+        "brand": "RED SOLUTION"
+    },
+    {
+        "id": 723723,
+        "name": "Элемент питания OPTICELL Basic С, Арт. 5051004, 2шт",
+        "priceRegular": 55999,
+        "price": 39999,
+        "brand": "OPTICELL"
+    },
+    {
+        "id": 748027,
+        "name": "Лампа светодиодная HOMECLUB груша 20Вт E27 теплый свет, Арт. LED-A70-20E2727",
+        "priceRegular": 22399,
+        "price": 22399,
+        "brand": "HOMECLUB"
+    },
+    {
+        "id": 748164,
+        "name": "Лампа светодиодная HOMECLUB груша 12Вт E27 теплый свет, Арт. LED-A60-12E2727",
+        "priceRegular": 18899,
+        "price": 18899,
+        "brand": "HOMECLUB"
+    },
+    {
+        "id": 748092,
+        "name": "Лампа светодиодная HOMECLUB груша 12Вт E27 нейтральный свет, Арт. LED-A60-12E2740",
+        "priceRegular": 17999,
+        "price": 17999,
+        "brand": "HOMECLUB"
+    },
+    {
+        "id": 733349,
+        "name": "Зубная щетка электрическая ORAL-B Vitality Pro D103.413.3",
+        "priceRegular": 531999,
+        "price": 391999,
+        "brand": "ORAL-B"
+    },
+    {
+        "id": 748150,
+        "name": "Лампа галогеновая HOMECLUB софит 50Вт GU5.3 теплый свет, Арт. HAL-MR16-50GU5.327",
+        "priceRegular": 12399,
+        "price": 12399,
+        "brand": "HOMECLUB"
+    },
+    {
+        "id": 749214,
+        "name": "Кабель GAL CU-5405 USB A – Type-C, 3A, текстиль, 2м",
+        "priceRegular": 49999,
+        "price": 40999,
+        "brand": "GAL"
+    },
+    {
+        "id": 361223,
+        "name": "Удлинитель сетевой ЭРА 20м, без заземления Арт. Б0017610",
+        "priceRegular": 230599,
+        "price": 150299,
+        "brand": "ЭРА"
+    },
+    {
+        "id": 499237,
+        "name": "Прибор для выпечки POLARIS PST 0105",
+        "priceRegular": 683899,
+        "price": 501499,
+        "brand": "POLARIS"
+    },
+    {
+        "id": 712281,
+        "name": "Мясорубка HOMECLUB 1500Вт, Арт. MG5016-GS",
+        "priceRegular": 499900,
+        "price": 309900,
+        "brand": "HOMECLUB"
+    },
+    {
+        "id": 725655,
+        "name": "Фонарь ручной LENTEL, Арт. IP44 MUT113",
+        "priceRegular": 51799,
+        "price": 34499,
+        "brand": "LENTEL"
+    },
+    {
+        "id": 746929,
+        "name": "Отпариватель ручной VIXTER 1700Вт, Арт. GSH-1600",
+        "priceRegular": 347899,
+        "price": 208699,
+        "brand": "VIXTER"
+    },
+    {
+        "id": 628019,
+        "name": "Грелка для ног HOMECLUB WJW-2203",
+        "priceRegular": 199900,
+        "price": 99900,
+        "brand": "HOMECLUB"
+    },
+    {
+        "id": 735720,
+        "name": "Аэрогриль RED SOLUTION 1500Вт, Арт. W262",
+        "priceRegular": 999909,
+        "price": 599900,
+        "brand": "RED SOLUTION"
+    },
+    {
+        "id": 748189,
+        "name": "Лампа светодиодная HOMECLUB цилиндр 30Вт E27 нейтральный свет, Арт. LED-T100-30E2740",
+        "priceRegular": 36399,
+        "price": 36399,
+        "brand": "HOMECLUB"
+    },
+    {
+        "id": 708889,
+        "name": "Лампа IEK LED Капсула 5Вт, 230В, 4000К, цоколь G4, Арт. LLE-CORN-5-230-40-G4",
+        "priceRegular": 25599,
+        "price": 11599,
+        "brand": "IEK"
+    },
+    {
+        "id": 751762,
+        "name": "Мельница для специй RED SOLUTION мощность 6Вт, Арт. EM891",
+        "priceRegular": 284050,
+        "price": 159900,
+        "brand": "RED SOLUTION"
+    },
+    {
+        "id": 748053,
+        "name": "Лампа галогеновая HOMECLUB софит 75Вт GU5.3 теплый свет, Арт. HAL-MR16-75GU5.327",
+        "priceRegular": 14599,
+        "price": 14599,
+        "brand": "HOMECLUB"
+    },
+    {
+        "id": 736539,
+        "name": "Утюг POLARIS с покрытием PRO 5 Ceramic, Арт. PIR 2497 AK Polaris",
+        "priceRegular": 395399,
+        "price": 265299,
+        "brand": "POLARIS"
+    },
+    {
+        "id": 749224,
+        "name": "Кабель GAL CU-2403/5475 USB A – 8 pin, 3А, нейлон, 1м",
+        "priceRegular": 40999,
+        "price": 30499,
+        "brand": "GAL"
+    },
+    {
+        "id": 770878,
+        "name": "Бритва электрическая POLARIS 3 плавающие роторные головки PMR 0310RC Wet&Dry PRO 5 blades",
+        "priceRegular": 344899,
+        "price": 274999,
+        "brand": "POLARIS"
+    },
+    {
+        "id": 792431,
+        "name": "Удлинитель сетевой GENERICA У03В 3 места 2P+PE/3м 3х1мм2 10А/250В, 3м, Арт. WYP10-10-03-03-ZK-G",
+        "priceRegular": 85499,
+        "price": 62699,
+        "brand": "GENERICA"
+    },
+    {
+        "id": 685635,
+        "name": "Мясорубка RED SOLUTION RMG-1213-6",
+        "priceRegular": 699000,
+        "price": 699000,
+        "brand": "RED SOLUTION"
+    },
+    {
+        "id": 744438,
+        "name": "Светильник настольный ЭРА LED 7Вт, дизайн под кожу",
+        "priceRegular": 113999,
+        "price": 93499,
+        "brand": "ЭРА"
+    },
+    {
+        "id": 647059,
+        "name": "Штопор электрический HOMECLUB Арт. KB1-602103",
+        "priceRegular": 86199,
+        "price": 86199,
+        "brand": "HOMECLUB"
+    },
+    {
+        "id": 68623,
+        "name": "Аккумулятор GP 270AAHC АА, 2650мАч, 2шт",
+        "priceRegular": 99399,
+        "price": 99399,
+        "brand": "GP"
+    },
+    {
+        "id": 749863,
+        "name": "Щетка для лица массажная HOMECLUB Oriental, 12 режимов, влагозащищенная, Арт. C1008CH",
+        "priceRegular": 110899,
+        "price": 110899,
+        "brand": "HOMECLUB"
+    },
+    {
+        "id": 708640,
+        "name": "Лампа светодиодная ЭРА Std LED R63-8W-840-E27 8Вт рефлектор нейтральный белый свет, Арт. Б0028490",
+        "priceRegular": 19799,
+        "price": 13999,
+        "brand": "ЭРА"
+    },
+    {
+        "id": 749223,
+        "name": "Кабель GAL CU-6164 Type-C – Type-С, 3A, силикон, 1м",
+        "priceRegular": 45999,
+        "price": 36999,
+        "brand": "GAL"
+    },
+    {
+        "id": 446884,
+        "name": "Плитка индукционная HOMECLUB LS-DC13/OLK-001",
+        "priceRegular": 313099,
+        "price": 313099,
+        "brand": "HOMECLUB"
+    },
+    {
+        "id": 736888,
+        "name": "Блендер погружной BRAYER 1500Вт, диски терки, шинковка, насадка для кубиков, Арт. BR1263",
+        "priceRegular": 695899,
+        "price": 579899,
+        "brand": "BRAYER"
+    },
+    {
+        "id": 691796,
+        "name": "Отпариватель ручной WELGOT, Арт. KG1808A",
+        "priceRegular": 347899,
+        "price": 179699,
+        "brand": "WELGOT"
+    },
+    {
+        "id": 684395,
+        "name": "Сушилка для продуктов HOMECLUB 33x26см, 5 уровней, Арт. CK-880A",
+        "priceRegular": 512899,
+        "price": 330499,
+        "brand": "HOMECLUB"
+    },
+    {
+        "id": 708855,
+        "name": "Лампа IEK LED Капсула 5Вт, 230В, 3000К, цоколь G4, Арт. LLE-CORN-5-230-30-G4",
+        "priceRegular": 25999,
+        "price": 11799,
+        "brand": "IEK"
+    },
+    {
+        "id": 746748,
+        "name": "Мясорубка РЕДМОНД черный, пластик/нержавеющая сталь, Арт. RMG-1236",
+        "priceRegular": 499900,
+        "price": 499900,
+        "brand": "РЕДМОНД"
+    },
+    {
+        "id": 748165,
+        "name": "Лампа светодиодная HOMECLUB рефлектор 6Вт E14 нейтральный свет, Арт. LED-R50-6E1440",
+        "priceRegular": 14599,
+        "price": 14599,
+        "brand": "HOMECLUB"
+    },
+    {
+        "id": 748179,
+        "name": "Лампа светодиодная HOMECLUB рефлектор 6Вт E14 теплый свет, Арт. LED-R50-6E1427",
+        "priceRegular": 14599,
+        "price": 14599,
+        "brand": "HOMECLUB"
+    },
+    {
+        "id": 708639,
+        "name": "Лампа светодиодная ЭРА Std LED R63-8W-827-E27 8Вт рефлектор теплый белый свет, Арт. Б0020557",
+        "priceRegular": 19799,
+        "price": 13999,
+        "brand": "ЭРА"
+    },
+    {
+        "id": 712263,
+        "name": "Миксер планетарный WELGOT 1500Вт, Арт. HE-8009",
+        "priceRegular": 999900,
+        "price": 719900,
+        "brand": "WELGOT"
+    },
+    {
+        "id": 696462,
+        "name": "Устройство зарядное сетевое AXXA 2 USB 2.4А, черный, Арт. 2402",
+        "priceRegular": 46799,
+        "price": 36299,
+        "brand": "AXXA"
+    },
+    {
+        "id": 833187,
+        "name": "Чайник стеклянный РЕДМОНД черный с деревом, стекло/пластик, 24,2х24,5х17см, Арт. KG251",
+        "priceRegular": 455899,
+        "price": 341899,
+        "brand": "РЕДМОНД"
+    },
+    {
+        "id": 831523,
+        "name": "Отпариватель ручной РЕДМОНД черный/белый/синий, пластик, 9,7х18х36,5см, Арт. SH1640/SH1639",
+        "priceRegular": 455899,
+        "price": 455899,
+        "brand": "РЕДМОНД"
+    },
+    {
+        "id": 741179,
+        "name": "Пылесос RED SOLUTION вертикальный, проводной, 600Вт, 50/60Гц, Арт. VC3015",
+        "priceRegular": 799909,
+        "price": 499900,
+        "brand": "RED SOLUTION"
+    },
+    {
+        "id": 637941,
+        "name": "Блендер HOMECLUB BL2005-CB, 220-240В, емкость 1.5л, 50-60Гц, 400Вт, 2 скоростных режима",
+        "priceRegular": 372799,
+        "price": 230499,
+        "brand": "HOMECLUB"
+    },
+    {
+        "id": 831496,
+        "name": "Мультиварка РЕДМОНД черный, металл/пластик, 27х30,3х27см, Арт. MC109",
+        "priceRegular": 671899,
+        "price": 671899,
+        "brand": "РЕДМОНД"
+    },
+    {
+        "id": 693738,
+        "name": "Мультиварка RED Evolution RMC-M51",
+        "priceRegular": 759800,
+        "price": 399900,
+        "brand": "RED"
+    },
+    {
+        "id": 746750,
+        "name": "Тостер РЕДМОНД серый/металл, пластик/металл, Арт. T906",
+        "priceRegular": 344899,
+        "price": 264399,
+        "brand": "РЕДМОНД"
+    },
+    {
+        "id": 686220,
+        "name": "Акустическая система LENTEL, Арт. C-TWE129",
+        "priceRegular": 849900,
+        "price": 499900,
+        "brand": "LENTEL"
+    },
+    {
+        "id": 738552,
+        "name": "Чайник RED SOLUTION мощность 1500Вт, объем 1.7л, Арт. RK-M114",
+        "priceRegular": 399900,
+        "price": 269900,
+        "brand": "RED SOLUTION"
+    },
+    {
+        "id": 685695,
+        "name": "Колонка портативная LENTEL, Арт. OS-933A",
+        "priceRegular": 119900,
+        "price": 89900,
+        "brand": "LENTEL"
+    },
+    {
+        "id": 541111,
+        "name": "Светильник настольный 365 ДНЕЙ TST-TLP02",
+        "priceRegular": 57699,
+        "price": 57699,
+        "brand": "365 ДНЕЙ"
+    },
+    {
+        "id": 833179,
+        "name": "Чайник РЕДМОНД черный, пластик/стекло, 22,3х26х15,7см, Арт. KG225",
+        "priceRegular": 451899,
+        "price": 451899,
+        "brand": "РЕДМОНД"
+    },
+    {
+        "id": 736323,
+        "name": "Фонарь кемпинговый LENTEL, Арт. COS02-1-YJ256240104",
+        "priceRegular": 167899,
+        "price": 114299,
+        "brand": "LENTEL"
+    },
+    {
+        "id": 749811,
+        "name": "Отпариватель ручной HOMECLUB Oriental, 1800Вт, сенсорное управление, керамика, Арт. T03",
+        "priceRegular": 523099,
+        "price": 523099,
+        "brand": "HOMECLUB"
+    },
+    {
+        "id": 650227,
+        "name": "Удлинитель электрический ЭРА U-5e-5m-3x1 с заземлением, 5 розеток, 5м, ПВС, 3x1мм2, 16А Арт. Б0028377",
+        "priceRegular": 109299,
+        "price": 87399,
+        "brand": "ЭРА"
+    },
+    {
+        "id": 626264,
+        "name": "Устройство зарядное сетевое DEPPA USB Type-C, Power Delivery, 20Вт,  белое",
+        "priceRegular": 99999,
+        "price": 54900,
+        "brand": "DEPPA"
+    },
+    {
+        "id": 742618,
+        "name": "Зубная щетка электрическая детская ORAL-B Chameleon тип 3708, 3+",
+        "priceRegular": 559999,
+        "price": 313599,
+        "brand": "ORAL-B"
+    },
+    {
+        "id": 654987,
+        "name": "Блендер BRAYER 800Вт, 2 скорости, черный, 350мл Арт. BR1240",
+        "priceRegular": 346899,
+        "price": 231899,
+        "brand": "BRAYER"
+    },
+    {
+        "id": 831521,
+        "name": "Парогенератор РЕДМОНД белый/синий, пластик, 20х26х39см, Арт. SS1622",
+        "priceRegular": 1016899,
+        "price": 677899,
+        "brand": "РЕДМОНД"
+    },
+    {
+        "id": 885177,
+        "name": "Фен RED SOLUTION мощность 1400Вт, тип двигателя BLDC, Арт. F585",
+        "priceRegular": 769899,
+        "price": 549899,
+        "brand": "RED SOLUTION"
+    },
+    {
+        "id": 657985,
+        "name": "Акустическая система LENTEL Арт. C-BWS056",
+        "priceRegular": 619900,
+        "price": 619900,
+        "brand": "LENTEL"
+    },
+    {
+        "id": 745588,
+        "name": "Лампа светодиодная HOMECLUB таблетка, 12Вт, цоколь GX53, холодный свет",
+        "priceRegular": 18299,
+        "price": 18299,
+        "brand": "HOMECLUB"
+    },
+    {
+        "id": 663193,
+        "name": "Фонарь туристический LENTEL регулируемый, с ручкой для переноски Арт. AL-6",
+        "priceRegular": 57499,
+        "price": 47199,
+        "brand": "LENTEL"
+    },
+    {
+        "id": 849970,
+        "name": "Чайник стеклянный РЕДМОНД черный/хром, металл/пластик/стекло, 17,8х26,6х22,4см, Арт. KG220",
+        "priceRegular": 689899,
+        "price": 507099,
+        "brand": "РЕДМОНД"
+    },
+    {
+        "id": 748167,
+        "name": "Лампа светодиодная HOMECLUB софит 10Вт GU5.3 нейтральный свет, Арт. LED-MR16-10GU5.340",
+        "priceRegular": 12299,
+        "price": 12299,
+        "brand": "HOMECLUB"
+    },
+    {
+        "id": 748181,
+        "name": "Лампа светодиодная HOMECLUB софит 10Вт GU5.3 холодный свет, Арт. LED-MR16-10GU5.365",
+        "priceRegular": 12299,
+        "price": 12299,
+        "brand": "HOMECLUB"
+    },
+    {
+        "id": 748093,
+        "name": "Лампа светодиодная HOMECLUB софит 10Вт GU5.3 теплый свет, Арт. LED-MR16-10GU5.327",
+        "priceRegular": 11699,
+        "price": 11699,
+        "brand": "HOMECLUB"
+    },
+    {
+        "id": 732809,
+        "name": "Светильник настольный HOMECLUB Планета, Арт. MU203-2",
+        "priceRegular": 117999,
+        "price": 53099,
+        "brand": "HOMECLUB"
+    },
+    {
+        "id": 883883,
+        "name": "Кофеварка для молотого кофе DELONGHI Эспрессо, 1450Вт, 1л, 15 бар, черная, Арт. EC820.B",
+        "priceRegular": 1869899,
+        "price": 1318899,
+        "brand": "DELONGHI"
+    },
+    {
+        "id": 854480,
+        "name": "Чайник электрический GAL в корпусе из нержавеющей стали, 1530Вт",
+        "priceRegular": 169399,
+        "price": 169399,
+        "brand": "GAL"
+    },
+    {
+        "id": 718695,
+        "name": "Чайник RED SOLUTION RK-M1561/RK-M157",
+        "priceRegular": 299900,
+        "price": 224900,
+        "brand": "RED SOLUTION"
+    },
+    {
+        "id": 695802,
+        "name": "Весы напольные POLARIS PWS 1890/1888/1892/1898 IQ Home, электронные",
+        "priceRegular": 299900,
+        "price": 199900,
+        "brand": "POLARIS"
+    },
+    {
+        "id": 833232,
+        "name": "Блендер погружной РЕДМОНД бронзовый, металл/пластик, 6,8х41,3х6,8см, Арт. BH404",
+        "priceRegular": 903899,
+        "price": 903899,
+        "brand": "РЕДМОНД"
+    },
+    {
+        "id": 541325,
+        "name": "Печь HOMECLUB JK30B02-H",
+        "priceRegular": 1025899,
+        "price": 1025899,
+        "brand": "HOMECLUB"
+    },
+    {
+        "id": 741163,
+        "name": "Гриль-духовка RED SOLUTION 2000Вт, гриль, духовка, барбекю, Арт. RGM-M815",
+        "priceRegular": 699909,
+        "price": 459900,
+        "brand": "RED SOLUTION"
+    },
+    {
+        "id": 748090,
+        "name": "Лампа светодиодная HOMECLUB груша 5Вт E27 теплый свет, Арт. LED-A55-5E2727",
+        "priceRegular": 9099,
+        "price": 9099,
+        "brand": "HOMECLUB"
+    },
+    {
+        "id": 683776,
+        "name": "Акустическая система LENTEL, Арт. AP-W108U",
+        "priceRegular": 517399,
+        "price": 413899,
+        "brand": "LENTEL"
+    },
+    {
+        "id": 725547,
+        "name": "Электробритва шейвер WELGOT сеточная аккумуляторная, портативная, Арт. B2575CH",
+        "priceRegular": 350899,
+        "price": 116999,
+        "brand": "WELGOT"
+    },
+    {
+        "id": 722558,
+        "name": "Сетевое зарядное устройство Lentel 65Вт, USB+TypeC, Арт. TST-BD02",
+        "priceRegular": 225899,
+        "price": 141199,
+        "brand": null
+    },
+    {
+        "id": 685633,
+        "name": "Мультиварка RED SOLUTION Sky Cooker RMC-M225S",
+        "priceRegular": 699000,
+        "price": 699000,
+        "brand": "RED SOLUTION"
+    },
+    {
+        "id": 650127,
+        "name": "Удлинитель электрический ЭРА U-5e-3m-3x1 с заземлением, 5 розеток, 3м, ПВС, 3x1мм2, 16А Арт. Б0028376",
+        "priceRegular": 91199,
+        "price": 74099,
+        "brand": "ЭРА"
+    },
+    {
+        "id": 723724,
+        "name": "Элемент питания OPTICELL Basic 9V, Арт. 5051003, 1шт",
+        "priceRegular": 53999,
+        "price": 39999,
+        "brand": "OPTICELL"
+    },
+    {
+        "id": 748025,
+        "name": "Лампа светодиодная HOMECLUB свеча 5Вт E27 нейтральный свет, Арт. LED-C37-5E2740",
+        "priceRegular": 9099,
+        "price": 9099,
+        "brand": "HOMECLUB"
+    },
+    {
+        "id": 748162,
+        "name": "Лампа светодиодная HOMECLUB свеча 10Вт E14 теплый свет, Арт. LED-C39-10E1427",
+        "priceRegular": 11699,
+        "price": 11699,
+        "brand": "HOMECLUB"
+    },
+    {
+        "id": 748082,
+        "name": "Лампа светодиодная HOMECLUB шар 5Вт E14 теплый свет, Арт. LED-G45-5E1427",
+        "priceRegular": 9099,
+        "price": 9099,
+        "brand": "HOMECLUB"
+    },
+    {
+        "id": 748054,
+        "name": "Лампа светодиодная HOMECLUB груша 5Вт E27 нейтральный свет, Арт. LED-A55-5E2740",
+        "priceRegular": 9599,
+        "price": 9599,
+        "brand": "HOMECLUB"
+    },
+    {
+        "id": 748158,
+        "name": "Лампа светодиодная HOMECLUB груша 5Вт E27 холодный свет, Арт. LED-A55-5E2765",
+        "priceRegular": 9599,
+        "price": 9599,
+        "brand": "HOMECLUB"
+    },
+    {
+        "id": 831497,
+        "name": "Тостер РЕДМОНД черный/хром, металл/пластик, 25,9х18,2х15,3см, Арт. T901",
+        "priceRegular": 451899,
+        "price": 451899,
+        "brand": "РЕДМОНД"
+    },
+    {
+        "id": 748056,
+        "name": "Лампа светодиодная HOMECLUB шар 5Вт E14 нейтральный свет, Арт. LED-G45-5E1440",
+        "priceRegular": 9599,
+        "price": 9599,
+        "brand": "HOMECLUB"
+    },
+    {
+        "id": 748091,
+        "name": "Лампа светодиодная HOMECLUB груша 10Вт E27 нейтральный свет, Арт. LED-A60-10E2740",
+        "priceRegular": 11699,
+        "price": 11699,
+        "brand": "HOMECLUB"
+    },
+    {
+        "id": 748156,
+        "name": "Лампа светодиодная HOMECLUB свеча на ветру 10Вт Е14 теплый свет, Арт. LED-CW39-10Е1427",
+        "priceRegular": 12299,
+        "price": 12299,
+        "brand": "HOMECLUB"
+    },
+    {
+        "id": 748169,
+        "name": "Лампа светодиодная HOMECLUB свеча на ветру 10Вт Е14 нейтральный свет, Арт. LED-CW39-10Е1440",
+        "priceRegular": 12299,
+        "price": 12299,
+        "brand": "HOMECLUB"
+    },
+    {
+        "id": 748083,
+        "name": "Лампа светодиодная HOMECLUB шар 10Вт E27 нейтральный свет, Арт. LED-G45-10E2740",
+        "priceRegular": 12299,
+        "price": 12299,
+        "brand": "HOMECLUB"
+    },
+    {
+        "id": 654849,
+        "name": "Светильник-ночник IEK 006, круг, 220В",
+        "priceRegular": 27099,
+        "price": 27099,
+        "brand": "IEK"
+    },
+    {
+        "id": 748026,
+        "name": "Лампа светодиодная HOMECLUB свеча 10Вт E27 теплый свет, Арт. LED-C39-10E2727",
+        "priceRegular": 12299,
+        "price": 12299,
+        "brand": "HOMECLUB"
+    },
+    {
+        "id": 748155,
+        "name": "Лампа светодиодная HOMECLUB свеча 10Вт E27 нейтральный свет, Арт. LED-C39-10E2740",
+        "priceRegular": 12299,
+        "price": 12299,
+        "brand": "HOMECLUB"
+    },
+    {
+        "id": 464093,
+        "name": "Коврик для игровой мыши PLAYMAX MP-01 средний",
+        "priceRegular": 56899,
+        "price": 56899,
+        "brand": "PLAYMAX"
+    },
+    {
+        "id": 748163,
+        "name": "Лампа светодиодная HOMECLUB шар 10Вт E14 нейтральный свет, Арт. LED-G45-10E1440",
+        "priceRegular": 11699,
+        "price": 11699,
+        "brand": "HOMECLUB"
+    },
+    {
+        "id": 748157,
+        "name": "Лампа светодиодная HOMECLUB шар 10Вт E27 теплый свет, Арт. LED-G45-10E2727",
+        "priceRegular": 12399,
+        "price": 12399,
+        "brand": "HOMECLUB"
+    },
+    {
+        "id": 748170,
+        "name": "Лампа светодиодная HOMECLUB шар 10Вт E14 теплый свет, Арт. LED-G45-10E1427",
+        "priceRegular": 12299,
+        "price": 12299,
+        "brand": "HOMECLUB"
+    },
+    {
+        "id": 748182,
+        "name": "Лампа светодиодная HOMECLUB таблетка 10Вт GX53 теплый свет, Арт. LED-GX53-10GX5327",
+        "priceRegular": 12299,
+        "price": 12299,
+        "brand": "HOMECLUB"
+    },
+    {
+        "id": 748174,
+        "name": "Лампа светодиодная HOMECLUB таблетка 8Вт GX53 нейтральный свет, Арт. LED-GX53-8GX5340",
+        "priceRegular": 12399,
+        "price": 12399,
+        "brand": "HOMECLUB"
+    },
+    {
+        "id": 748188,
+        "name": "Лампа светодиодная HOMECLUB таблетка 10Вт GX53 нейтральный свет, Арт. LED-GX53-10GX5340",
+        "priceRegular": 12299,
+        "price": 12299,
+        "brand": "HOMECLUB"
+    },
+    {
+        "id": 748208,
+        "name": "Лампа светодиодная HOMECLUB таблетка 8Вт GX53 теплый свет, Арт. LED-GX53-8GX5327",
+        "priceRegular": 12999,
+        "price": 12999,
+        "brand": "HOMECLUB"
+    },
+    {
+        "id": 831520,
+        "name": "Мультиварка РЕДМОНД черный, пластик/сталь, 28,8х24,5х38,5см, Арт. RMC-M902",
+        "priceRegular": 1034899,
+        "price": 1034899,
+        "brand": "РЕДМОНД"
+    },
+    {
+        "id": 748051,
+        "name": "Лампа галогеновая HOMECLUB капсула 40Вт G4 теплый свет, Арт. HAL-JCD-40G427",
+        "priceRegular": 4799,
+        "price": 4799,
+        "brand": "HOMECLUB"
+    },
+    {
+        "id": 888008,
+        "name": "Батарейки CAMELION LR03, 1,5В, 1250 мАч, Арт. 14260, 12шт",
+        "priceRegular": 55999,
+        "price": 55999,
+        "brand": "CAMELION"
+    },
+    {
+        "id": 888010,
+        "name": "Батарейки CAMELION Plus Alkaline LR6 BL-12 (LR6-HP12, пальчиковая АА 1,5В), Арт. 5818, 12шт",
+        "priceRegular": 55999,
+        "price": 55999,
+        "brand": "CAMELION"
+    },
+    {
+        "id": 748148,
+        "name": "Лампа галогеновая HOMECLUB капсула 40Вт G9 теплый свет, Арт. HAL-JCD-40G927",
+        "priceRegular": 4799,
+        "price": 4799,
+        "brand": "HOMECLUB"
+    },
+    {
+        "id": 690539,
+        "name": "Минипекарня RED SOLUTION RMB-M603",
+        "priceRegular": 499900,
+        "price": 399900,
+        "brand": "RED SOLUTION"
+    },
+    {
+        "id": 746751,
+        "name": "Гриль РЕДМОНД механический тип управления, серебро, металл/пластик, Арт. GM308",
+        "priceRegular": 799900,
+        "price": 549900,
+        "brand": "РЕДМОНД"
+    },
+    {
+        "id": 215896,
+        "name": "Фонарь-прожектор LENTEL GL07 2в1, 19+15 светодиодов, аккумуляторный",
+        "priceRegular": 89899,
+        "price": 89899,
+        "brand": "LENTEL"
+    },
+    {
+        "id": 888009,
+        "name": "Батарейки CAMELION Plus Alkaline LR20 BL-2 (LR20-BP2, 1,5В), Арт. 1654, 2шт",
+        "priceRegular": 44799,
+        "price": 44799,
+        "brand": "CAMELION"
+    },
+    {
+        "id": 792432,
+        "name": "Удлинитель сетевой GENERICA У03В 3 места 2P+PE/5м 3х1мм2 10А/250В, 5м, Арт. WYP10-10-03-05-ZK-G",
+        "priceRegular": 102599,
+        "price": 74099,
+        "brand": "GENERICA"
+    },
+    {
+        "id": 724394,
+        "name": "Акустическая система LENTEL, Арт. OS-1005",
+        "priceRegular": 249900,
+        "price": 169900,
+        "brand": "LENTEL"
+    },
+    {
+        "id": 748149,
+        "name": "Лампа галогеновая HOMECLUB капсула 60Вт G9 теплый свет, Арт. HAL-JCD-60G927",
+        "priceRegular": 6599,
+        "price": 6599,
+        "brand": "HOMECLUB"
+    },
+    {
+        "id": 720933,
+        "name": "Кормушка умная для домашних животных RED SOLUTION RED FOR PETS 01S",
+        "priceRegular": 999900,
+        "price": 499999,
+        "brand": "RED SOLUTION"
+    },
+    {
+        "id": 736544,
+        "name": "Машинка для стрижки POLARIS 2в1: для волос и бороды, Арт. PHC 2200 Polaris",
+        "priceRegular": 335899,
+        "price": 335899,
+        "brand": "POLARIS"
+    },
+    {
+        "id": 720920,
+        "name": "Кофеварка RED SOLUTION COLORSENSE M1500D, 1350Вт, 0.9л",
+        "priceRegular": 1599900,
+        "price": 1599900,
+        "brand": "RED SOLUTION"
+    },
+    {
+        "id": 684753,
+        "name": "Сушилка для продуктов HOMECLUB 33x33см, 5 уровней, Арт. CK-770",
+        "priceRegular": 451899,
+        "price": 451899,
+        "brand": "HOMECLUB"
+    },
+    {
+        "id": 527891,
+        "name": "Насадки сменные для электрической зубной щетки COLGATE Proclinical 150, мягкие, 2шт",
+        "priceRegular": 126499,
+        "price": 105499,
+        "brand": "COLGATE"
+    },
+    {
+        "id": 743359,
+        "name": "Массажер универсальный WELGOT с подогревом, съемный чехол, \r\nавтоотключение, Арт. M30938",
+        "priceRegular": 549899,
+        "price": 329899,
+        "brand": "WELGOT"
+    },
+    {
+        "id": 748084,
+        "name": "Лампа светодиодная HOMECLUB рефлектор 7Вт E14 теплый свет, Арт. LED-R50-7E1427",
+        "priceRegular": 20099,
+        "price": 20099,
+        "brand": "HOMECLUB"
+    },
+    {
+        "id": 443903,
+        "name": "Наушники GAL с микрофоном, черные/зеленые, Арт. HM-060BK/-060GR",
+        "priceRegular": 45999,
+        "price": 35699,
+        "brand": "GAL"
+    },
+    {
+        "id": 748178,
+        "name": "Лампа светодиодная HOMECLUB груша 12Вт E27 холодный свет, Арт. LED-A60-12E2765",
+        "priceRegular": 17999,
+        "price": 17999,
+        "brand": "HOMECLUB"
+    },
+    {
+        "id": 748085,
+        "name": "Лампа светодиодная HOMECLUB таблетка 12Вт GX53 теплый свет, Арт. LED-GX53-12GX5327",
+        "priceRegular": 20099,
+        "price": 20099,
+        "brand": "HOMECLUB"
+    },
+    {
+        "id": 748172,
+        "name": "Лампа светодиодная HOMECLUB рефлектор 7Вт E14 нейтральный свет, Арт. LED-R50-7E1440",
+        "priceRegular": 20099,
+        "price": 20099,
+        "brand": "HOMECLUB"
+    },
+    {
+        "id": 748175,
+        "name": "Лампа светодиодная HOMECLUB таблетка 12Вт GX53 нейтральный свет, Арт. LED-GX53-12GX5340",
+        "priceRegular": 20099,
+        "price": 20099,
+        "brand": "HOMECLUB"
+    },
+    {
+        "id": 654844,
+        "name": "Светильник-ночник IEK 007, овал, 3 цвета, 220В",
+        "priceRegular": 32799,
+        "price": 28099,
+        "brand": "IEK"
+    },
+    {
+        "id": 748171,
+        "name": "Лампа светодиодная HOMECLUB груша 20Вт E27 нейтральный свет, Арт. LED-A70-20E2740",
+        "priceRegular": 22399,
+        "price": 22399,
+        "brand": "HOMECLUB"
+    },
+    {
+        "id": 748192,
+        "name": "Лампа светодиодная HOMECLUB груша 15Вт E27 нейтральный свет, Арт. LED-A60-15E2740",
+        "priceRegular": 22399,
+        "price": 22399,
+        "brand": "HOMECLUB"
+    },
+    {
+        "id": 748199,
+        "name": "Лампа светодиодная HOMECLUB софит 12Вт GU10 теплый свет, Арт. LED-MRG-12GU1027",
+        "priceRegular": 22399,
+        "price": 22399,
+        "brand": "HOMECLUB"
+    },
+    {
+        "id": 865987,
+        "name": "Весы кухонные TENDENZA LED-экран, 2хААА, шаг 1г, максимальный вес 5кг, Арт. TZ-KS101",
+        "priceRegular": 116999,
+        "price": 70199,
+        "brand": "TENDENZA"
+    },
+    {
+        "id": 732871,
+        "name": "Миксер планетарный HOMECLUB 1000Вт, 3.5л, Арт. SM-969",
+        "priceRegular": 899900,
+        "price": 899900,
+        "brand": "HOMECLUB"
+    },
+    {
+        "id": 748115,
+        "name": "Лампа галогеновая HOMECLUB капсула 60Вт G4 теплый свет, Арт. HAL-JCD-60G427",
+        "priceRegular": 6599,
+        "price": 6599,
+        "brand": "HOMECLUB"
+    },
+    {
+        "id": 831524,
+        "name": "Увлажнитель воздуха РЕДМОНД белый, пластик, 20х27,2х20см, Арт. HF2204",
+        "priceRegular": 447899,
+        "price": 335899,
+        "brand": "РЕДМОНД"
+    },
+    {
+        "id": 543045,
+        "name": "Лампа светодиодная ФОТОН JCD 4Вт G4, теплый свет",
+        "priceRegular": 23799,
+        "price": 23799,
+        "brand": "ФОТОН"
+    },
+    {
+        "id": 831518,
+        "name": "Машинка для стрижки РЕДМОНД черный/шампань, пластик/нержавеющая сталь, 18,5х4,2х4,9см, Арт. RHC-6202",
+        "priceRegular": 225899,
+        "price": 225899,
+        "brand": "РЕДМОНД"
+    },
+    {
+        "id": 745474,
+        "name": "Лампа светодиодная HOMECLUB капсула, 7Вт, цоколь G4, нейтральный свет",
+        "priceRegular": 25299,
+        "price": 25299,
+        "brand": "HOMECLUB"
+    },
+    {
+        "id": 745475,
+        "name": "Лампа светодиодная HOMECLUB капсула, 7Вт, цоколь G4, теплый свет",
+        "priceRegular": 25999,
+        "price": 25999,
+        "brand": "HOMECLUB"
+    },
+    {
+        "id": 748186,
+        "name": "Лампа светодиодная HOMECLUB груша 15Вт E27 теплый свет, Арт. LED-A60-15E2727",
+        "priceRegular": 23599,
+        "price": 23599,
+        "brand": "HOMECLUB"
+    },
+    {
+        "id": 743083,
+        "name": "Тостер SWISS DIAMOND 930Вт, нержавеющая сталь,7 режимов, съемный лоток, Арт. 20000000812",
+        "priceRegular": 695899,
+        "price": 324699,
+        "brand": "SWISS DIAMOND"
+    },
+    {
+        "id": 691959,
+        "name": "Блендер POLARIS PHB 1278, белый",
+        "priceRegular": 399900,
+        "price": 191940,
+        "brand": "POLARIS"
+    },
+    {
+        "id": 683828,
+        "name": "Акустическая система LENTEL, Арт. AP-G217XU",
+        "priceRegular": 819900,
+        "price": 529900,
+        "brand": "LENTEL"
+    },
+    {
+        "id": 720923,
+        "name": "Минипекарня RED SOLUTION COLORSENSE PRO 800, 1050Вт",
+        "priceRegular": 783899,
+        "price": 783899,
+        "brand": "RED SOLUTION"
+    },
+    {
+        "id": 748183,
+        "name": "Лампа светодиодная HOMECLUB цилиндр 30Вт E27 теплый свет, Арт. LED-T100-30E2727",
+        "priceRegular": 38399,
+        "price": 38399,
+        "brand": "HOMECLUB"
+    },
+    {
+        "id": 712288,
+        "name": "Мясорубка WELGOT 2000Вт, Арт. MG5008-GS",
+        "priceRegular": 790899,
+        "price": 790899,
+        "brand": "WELGOT"
+    },
+    {
+        "id": 749734,
+        "name": "Отпариватель ручной RED SOLUTION напряжение 220–240В, 50/60Гц, мощность 1000Вт, Арт. HS760",
+        "priceRegular": 219900,
+        "price": 199900,
+        "brand": "RED SOLUTION"
+    },
+    {
+        "id": 730535,
+        "name": "Мясорубка WELGOT 9в1, мощность 2000Вт, с теркой и шинковкой, Арт. MG5008-GS",
+        "priceRegular": 899900,
+        "price": 509900,
+        "brand": "WELGOT"
+    },
+    {
+        "id": 748116,
+        "name": "Лампа галогеновая HOMECLUB софит 50Вт GU4 теплый свет, Арт. HAL-MR16-50GU427",
+        "priceRegular": 10799,
+        "price": 10799,
+        "brand": "HOMECLUB"
+    },
+    {
+        "id": 749735,
+        "name": "Кофеварка RED SOLUTION мощность 1300Вт, напряжение 220–240В, 50/60Гц, Арт. CM1526",
+        "priceRegular": 699000,
+        "price": 649900,
+        "brand": "RED SOLUTION"
+    },
+    {
+        "id": 744456,
+        "name": "Утюг HYUNDAI H-SI01573/H-SI01564, 2600Вт, в ассортименте",
+        "priceRegular": 399900,
+        "price": 234900,
+        "brand": "HYUNDAI"
+    },
+    {
+        "id": 746752,
+        "name": "Отпариватель ручной РЕДМОНД черный/красный, пластик, Арт. SH1636",
+        "priceRegular": 574899,
+        "price": 402399,
+        "brand": "РЕДМОНД"
+    },
+    {
+        "id": 770862,
+        "name": "Весы электронные POLARIS черные, Арт. PWS 1811DG",
+        "priceRegular": 227899,
+        "price": 148099,
+        "brand": "POLARIS"
+    },
+    {
+        "id": 709414,
+        "name": "Гриль HOMECLUB, Арт. JK-305M",
+        "priceRegular": 347899,
+        "price": 179699,
+        "brand": "HOMECLUB"
+    },
+    {
+        "id": 770863,
+        "name": "Электрочайник POLARIS PWK 1839C Water Way Pro черный",
+        "priceRegular": 344899,
+        "price": 252899,
+        "brand": "POLARIS"
+    },
+    {
+        "id": 712076,
+        "name": "Блендер погружной WELGOT 4в1, 1260Вт, Арт. JK1192",
+        "priceRegular": 551899,
+        "price": 287399,
+        "brand": "WELGOT"
+    },
+    {
+        "id": 725656,
+        "name": "Фонарь-прожектор LENTEL, Арт. COS04-BF06",
+        "priceRegular": 167899,
+        "price": 103099,
+        "brand": "LENTEL"
+    },
+    {
+        "id": 865573,
+        "name": "Миксер планетарный CENTEK 1200Вт, 12 скоростей, режимы: замешивание теста, импульсный",
+        "priceRegular": 879899,
+        "price": 549899,
+        "brand": "CENTEK"
+    },
+    {
+        "id": 720316,
+        "name": "СВЧ-печь HOMECLUB, Арт. P70H20P-SF",
+        "priceRegular": 804899,
+        "price": 643899,
+        "brand": "HOMECLUB"
+    },
+    {
+        "id": 732812,
+        "name": "Светильник настольный HOMECLUB Динозавр, Арт. MU203-6",
+        "priceRegular": 116999,
+        "price": 52699,
+        "brand": "HOMECLUB"
+    },
+    {
+        "id": 709682,
+        "name": "Наушники беспроводные DEPPA Air Buds Pro с микрофоном TWS, BT 5.3, LED, 300 мАч, черный, Арт. 44193",
+        "priceRegular": 214599,
+        "price": 163799,
+        "brand": "DEPPA"
+    },
+    {
+        "id": 750586,
+        "name": "Утюг BRAUN резервуар – 270 мл, подача пара – 45г/мин, паровой удар – 170 г/мин, Арт. FI3124PU",
+        "priceRegular": 459899,
+        "price": 459899,
+        "brand": "BRAUN"
+    },
+    {
+        "id": 770879,
+        "name": "Блендер ручной POLARIS 3в1: измельчитель, миксер, блендер, черный, Арт. PHB 1067",
+        "priceRegular": 394299,
+        "price": 336299,
+        "brand": "POLARIS"
+    },
+    {
+        "id": 722559,
+        "name": "Акустическая система Lentel, Арт. C-BWS97",
+        "priceRegular": 399900,
+        "price": 199900,
+        "brand": null
+    },
+    {
+        "id": 749913,
+        "name": "Ночник-проектор HOMECLUB Астронавт с гитарой, Арт. MUAUS02",
+        "priceRegular": 227899,
+        "price": 136699,
+        "brand": "HOMECLUB"
+    },
+    {
+        "id": 732804,
+        "name": "Светильник настольный HOMECLUB Облако, Арт. MU203-5",
+        "priceRegular": 113999,
+        "price": 52499,
+        "brand": "HOMECLUB"
+    },
+    {
+        "id": 728333,
+        "name": "Бритва POLARIS 5Вт, Арт. PMR 0420R",
+        "priceRegular": 455899,
+        "price": 348799,
+        "brand": "POLARIS"
+    },
+    {
+        "id": 750551,
+        "name": "Электробритва HOMECLUB шейвер, сеточная, аккумуляторная, Арт. B2575CH",
+        "priceRegular": 219899,
+        "price": 219899,
+        "brand": "HOMECLUB"
+    },
+    {
+        "id": 770882,
+        "name": "Мультиварка POLARIS 300 режимов приготовления, черная, 3л, Арт. PMC 0594AD",
+        "priceRegular": 569899,
+        "price": 521599,
+        "brand": "POLARIS"
+    },
+    {
+        "id": 748024,
+        "name": "Лампа галогеновая HOMECLUB софит 50Вт GU10 теплый свет, Арт. HAL-MRG-50GU1027",
+        "priceRegular": 19099,
+        "price": 19099,
+        "brand": "HOMECLUB"
+    },
+    {
+        "id": 579868,
+        "name": "Увлажнитель воздуха 365 ДНЕЙ TST-DDS04",
+        "priceRegular": 79900,
+        "price": 49900,
+        "brand": "365 ДНЕЙ"
+    },
+    {
+        "id": 864274,
+        "name": "Сетевой фильтр ЭРА USF-4es-1,5m-2xUSBAC, с заземлением с выключателем, 4 розетки",
+        "priceRegular": 136799,
+        "price": 136799,
+        "brand": "ЭРА"
+    },
+    {
+        "id": 545764,
+        "name": "Блендер POLARIS PHB 1065",
+        "priceRegular": 349900,
+        "price": 309900,
+        "brand": "POLARIS"
+    },
+    {
+        "id": 736540,
+        "name": "Блендер POLARIS 3в1: измельчитель, блендер, миксер, Арт. PHB 1487 Polaris",
+        "priceRegular": 574899,
+        "price": 459899,
+        "brand": "POLARIS"
+    },
+    {
+        "id": 741183,
+        "name": "Сушилка для овощей и фруктов RED SOLUTION 400Вт, поддоны для фруктов, пастилы, трав, Арт. DD011V",
+        "priceRegular": 599900,
+        "price": 599900,
+        "brand": "RED SOLUTION"
+    },
+    {
+        "id": 670918,
+        "name": "Миксер планетарный RED Emotions RFM-537",
+        "priceRegular": 999900,
+        "price": 999900,
+        "brand": "RED"
+    },
+    {
+        "id": 560069,
+        "name": "Кабель Aux LENTEL 3,5 Jack – 3,5 Jack, белый Арт. 126842, 1м",
+        "priceRegular": 23299,
+        "price": 23299,
+        "brand": "LENTEL"
+    },
+    {
+        "id": 770866,
+        "name": "Кофеварка POLARIS 3в1, черная, Арт. PCM 2036 3-in-1",
+        "priceRegular": 1016899,
+        "price": 903899,
+        "brand": "POLARIS"
+    },
+    {
+        "id": 639918,
+        "name": "Кабель GAL 2630 3.5 Jack plug-3.5 Jack plug, с пружиной, черный, 1м",
+        "priceRegular": 35099,
+        "price": 30499,
+        "brand": "GAL"
+    },
+    {
+        "id": 724492,
+        "name": "Кофеварка POLARIS PCM 4017 эспрессо, нержавеющая сталь",
+        "priceRegular": 734399,
+        "price": 734399,
+        "brand": "POLARIS"
+    },
+    {
+        "id": 721344,
+        "name": "Мясорубка POLARIS PMG 2050 RUS, в ассортименте",
+        "priceRegular": 927899,
+        "price": 777099,
+        "brand": "POLARIS"
+    },
+    {
+        "id": 831522,
+        "name": "Фен РЕДМОНД белый, пластик, 24х11,8х7см, Арт. HD1702",
+        "priceRegular": 338899,
+        "price": 338899,
+        "brand": "РЕДМОНД"
+    },
+    {
+        "id": 724532,
+        "name": "Бритва электрическая POLARIS PMR 0441RC ProLong 4D Li, черная",
+        "priceRegular": 349900,
+        "price": 199900,
+        "brand": "POLARIS"
+    },
+    {
+        "id": 749712,
+        "name": "Ночник-проектор HOMECLUB Астронавт со звездой, Арт. MUAUS01",
+        "priceRegular": 221899,
+        "price": 133099,
+        "brand": "HOMECLUB"
+    },
+    {
+        "id": 725623,
+        "name": "Фонарь складной LENTEL многофункциональный, Арт. COS02-1-YJ256240119",
+        "priceRegular": 112999,
+        "price": 81399,
+        "brand": "LENTEL"
+    },
+    {
+        "id": 749218,
+        "name": "Кабель GAL CU-5472 Type-C – Type-С, 3A, нейлон, 1м",
+        "priceRegular": 47099,
+        "price": 35399,
+        "brand": "GAL"
+    },
+    {
+        "id": 831519,
+        "name": "Гриль РЕДМОНД бронзовый/бежевый, нержавеющая сталь/пластик, \r\n36х15,6х35,3см, Арт. GM303",
+        "priceRegular": 1839899,
+        "price": 1839899,
+        "brand": "РЕДМОНД"
+    }
+]
